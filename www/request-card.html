@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedir cartão de sócio — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Pede o teu cartão de sócio do Woogie Boogie Video Club. É grátis."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/pages/request-card.css" />
+    <script src="scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+
+    <main id="content">
+      <div class="auth">
+        <section class="auth-brand" aria-labelledby="title-auth">
+          <a
+            class="logo-dark-large"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img
+              class="logo-icon"
+              src="images/tape.svg"
+              alt=""
+            /><span class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <h1 class="auth-title" id="title-auth">
+            Torna-te sócio do clube.
+          </h1>
+          <p class="marker">é grátis e leva um minuto</p>
+          <div
+            class="member-card"
+            role="img"
+            aria-label="Cartão de sócio de O teu nome, número _ _ _ _"
+          >
+            <div class="member-card-header">
+              <img class="tape-icon" src="images/tape.svg" alt="" /><span
+                >WOOGIE BOOGIE VIDEO CLUB</span
+              ><span>SÓCIO</span>
+            </div>
+            <div class="member-card-stripes">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="member-card-title">Cartão de sócio</p>
+            <div class="member-card-data">
+              <div>
+                <span class="member-card-label">Nome</span
+                ><span class="member-card-value">O teu nome</span>
+              </div>
+              <div>
+                <span class="member-card-label">Nº de sócio</span
+                ><span class="member-card-value-mono"
+                  >_ _ _ _</span
+                >
+              </div>
+            </div>
+            <div class="member-card-footer">
+              <span class="barcode"></span>
+              <div class="member-card-expiry">
+                <span class="member-card-label">Válido até</span>12/27
+              </div>
+            </div>
+          </div>
+          <p><span class="badge-reserved">Pendente de validação</span></p>
+          <p class="muted-text">
+            O número de sócio aparece no teu cartão assim que o gerente validar
+            o pedido. É com ele que entras, reservas e licitas.
+          </p>
+        </section>
+        <section class="auth-form" aria-labelledby="title-form">
+          <h2 class="eyebrow" id="title-form">Pedir cartão</h2>
+          <form class="form" action="cartao-socio.html" method="get">
+            <div class="field">
+              <label class="field-label" for="name">Nome completo</label>
+              <input
+                class="field-input"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="O teu nome"
+                required
+              />
+            </div>
+            <div class="field">
+              <label class="field-label" for="email">Email</label>
+              <input
+                class="field-input"
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nome@email.pt"
+                required
+              />
+            </div>
+            <div class="field">
+              <label class="field-label" for="phone">Telemóvel</label>
+              <input
+                class="field-input"
+                id="phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                pattern="9[0-9]{8}"
+                placeholder="9XX XXX XXX"
+              />
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label class="field-label" for="password">Palavra-passe</label>
+                <input
+                  class="field-input"
+                  id="password"
+                  name="password"
+                  type="password"
+                  minlength="6"
+                  autocomplete="new-password"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label class="field-label" for="confirm">Confirmar</label>
+                <input
+                  class="field-input"
+                  id="confirm"
+                  name="confirm"
+                  type="password"
+                  minlength="6"
+                  autocomplete="new-password"
+                  required
+                />
+              </div>
+            </div>
+            <label class="checkbox"
+              ><input type="checkbox" name="rules" required /><i
+                class="checkbox-icon icon-check"
+                aria-hidden="true"
+              ></i>
+              Aceito as regras de aluguer e devolução</label
+            >
+            <button class="button-wide" type="submit">
+              Pedir cartão
+            </button>
+          </form>
+          <div class="auth-alternative-text">
+            <p>
+              Já és sócio?
+              <a class="link" href="login.html">Entrar com o nº de sócio</a>
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

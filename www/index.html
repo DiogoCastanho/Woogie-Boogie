@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Início — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="O videoclube dos anos 80, agora online: escolhe uma cassete, reserva e levanta ao balcão."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Abril+Fatface&family=Anton&family=Bowlby+One&family=Bungee&family=Limelight&family=Righteous&family=Staatliches&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/pages/index.css" />
+    <script src="scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <p class="warning-stripe">
+      NOVIDADES TODAS AS SEXTAS · FIM DE SEMANA: 2 CASSETES + LEITOR · DEVOLVE
+      ATÉ ÀS 20H
+    </p>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li>
+              <a class="nav-link" href="index.html" aria-current="page"
+                >Início</a
+              >
+            </li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li>
+              <a class="nav-link" href="member-card.html">Cartão de sócio</a>
+            </li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <a class="nav-login" href="login.html"
+          >Login</a
+        >
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html" aria-current="page">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="member-card.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="login.html"
+          >Entrar com o nº de sócio</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <section class="showcase" aria-labelledby="title-showcase">
+        <div class="showcase-text">
+          <p class="store-chip">★ A TUA LOJA DE BAIRRO · ABERTO ATÉ ÀS 22H</p>
+          <h1 class="showcase-title" id="title-showcase">
+            Bem-vindo ao videoclube.
+          </h1>
+          <p class="showcase-lead">
+            Escolhe uma cassete na prateleira, reserva em segundos e vem
+            buscá-la ao balcão. Sem filas, sem pressa — só cinema à moda antiga.
+          </p>
+          <div class="button-group">
+            <a class="button" href="catalog.html">Ver catálogo</a>
+            <a class="button-mustard" href="request-card.html"
+              >Pedir cartão de sócio</a
+            >
+          </div>
+          <dl class="numbers">
+            <div>
+              <dt>Títulos em VHS</dt>
+              <dd>120+</dd>
+            </div>
+            <div>
+              <dt>Por aluguer</dt>
+              <dd>3 dias</dd>
+            </div>
+            <div>
+              <dt>Reservas online</dt>
+              <dd>24/7</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="showcase-window" aria-label="Cassetes em destaque">
+          <a class="vhs-cover-small" href="movie.html"
+            ><span class="vhs-cover-top" aria-hidden="true"
+              ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+            ><span class="vhs-cover-poster-mustard"
+              ><span class="badge-available">Disponível</span
+              ><span
+                class="vhs-cover-poster-title-long-righteous"
+                aria-hidden="true"
+                >Regresso ao Futuro</span
+              ></span
+            ><span class="vhs-cover-label"
+              ><span class="vhs-cover-title">Regresso ao Futuro</span
+              ><span class="vhs-cover-meta">Aventura · M/12</span></span
+            ></a
+          >
+          <a class="vhs-cover-small" href="movie.html"
+            ><span class="vhs-cover-top" aria-hidden="true"
+              ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+            ><span class="vhs-cover-poster-teal"
+              ><span class="badge-available">Disponível</span
+              ><span
+                class="vhs-cover-poster-title-long-bungee"
+                aria-hidden="true"
+                >Os Caça-Fantasmas</span
+              ></span
+            ><span class="vhs-cover-label"
+              ><span class="vhs-cover-title">Os Caça-Fantasmas</span
+              ><span class="vhs-cover-meta">Comédia · M/12</span></span
+            ></a
+          >
+          <a class="vhs-cover-small" href="movie.html"
+            ><span class="vhs-cover-top" aria-hidden="true"
+              ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+            ><span class="vhs-cover-poster-night"
+              ><span class="badge-reserved">Reservada</span
+              ><span
+                class="vhs-cover-poster-title-archivo"
+                aria-hidden="true"
+                >Blade Runner</span
+              ></span
+            ><span class="vhs-cover-label"
+              ><span class="vhs-cover-title">Blade Runner</span
+              ><span class="vhs-cover-meta">Ficção · M/16</span></span
+            ></a
+          >
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="title-new">
+        <div class="section-header">
+          <div>
+            <h2 class="title-h2" id="title-new">Novidades da semana</h2>
+            <p class="marker-red">acabadas de chegar!</p>
+          </div>
+          <a class="arrow-link" href="catalog.html">Ver catálogo completo →</a>
+        </div>
+        <div class="shelf">
+          <ul class="cover-row" role="list">
+            <li>
+              <a class="vhs-cover" href="movie.html"
+                ><span class="vhs-cover-top" aria-hidden="true"
+                  ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+                ><span class="vhs-cover-poster-paper"
+                  ><span class="badge-new">Novidade</span
+                  ><span
+                    class="vhs-cover-poster-title-archivo"
+                    aria-hidden="true"
+                    >Os Goonies</span
+                  ></span
+                ><span class="vhs-cover-label"
+                  ><span class="vhs-cover-title">Os Goonies</span
+                  ><span class="vhs-cover-meta">Aventura · M/6</span></span
+                ></a
+              >
+            </li>
+            <li>
+              <a class="vhs-cover" href="movie.html"
+                ><span class="vhs-cover-top" aria-hidden="true"
+                  ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+                ><span class="vhs-cover-poster-night"
+                  ><span class="badge-reserved">Reservada</span
+                  ><span
+                    class="vhs-cover-poster-title-long-righteous"
+                    aria-hidden="true"
+                    >Gremlins</span
+                  ></span
+                ><span class="vhs-cover-label"
+                  ><span class="vhs-cover-title">Gremlins</span
+                  ><span class="vhs-cover-meta">Comédia · M/12</span></span
+                ></a
+              >
+            </li>
+            <li>
+              <a class="vhs-cover" href="movie.html"
+                ><span class="vhs-cover-top" aria-hidden="true"
+                  ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+                ><span class="vhs-cover-poster-ink"
+                  ><span class="badge-available">Disponível</span
+                  ><span
+                    class="vhs-cover-poster-title-archivo"
+                    aria-hidden="true"
+                    >Top Gun</span
+                  ></span
+                ><span class="vhs-cover-label"
+                  ><span class="vhs-cover-title">Top Gun</span
+                  ><span class="vhs-cover-meta">Ação · M/12</span></span
+                ></a
+              >
+            </li>
+            <li>
+              <a class="vhs-cover" href="movie.html"
+                ><span class="vhs-cover-top" aria-hidden="true"
+                  ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+                ><span class="vhs-cover-poster-beige"
+                  ><span class="badge-available">Disponível</span
+                  ><span
+                    class="vhs-cover-poster-title-long-abril"
+                    aria-hidden="true"
+                    >Footloose</span
+                  ></span
+                ><span class="vhs-cover-label"
+                  ><span class="vhs-cover-title">Footloose</span
+                  ><span class="vhs-cover-meta">Comédia · M/12</span></span
+                ></a
+              >
+            </li>
+            <li>
+              <a class="vhs-cover" href="movie.html"
+                ><span class="vhs-cover-top" aria-hidden="true"
+                  ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+                ><span class="vhs-cover-poster-mustard"
+                  ><span class="badge-rented">Alugada</span
+                  ><span
+                    class="vhs-cover-poster-title-anton"
+                    aria-hidden="true"
+                    >Rocky IV</span
+                  ></span
+                ><span class="vhs-cover-label"
+                  ><span class="vhs-cover-title">Rocky IV</span
+                  ><span class="vhs-cover-meta">Ação · M/12</span></span
+                ></a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="manager-pick"
+        aria-labelledby="title-manager"
+      >
+        <div class="manager-pick-note">
+          <h2 class="manager-pick-eyebrow" id="title-manager">
+            Escolha do gerente
+          </h2>
+          <blockquote>
+            <p class="manager-pick-quote">
+              Este fim de semana, leva o Blade Runner. Só temos 2 cópias
+              disponíveis e costumam desaparecer da prateleira à sexta!
+            </p>
+            <footer class="manager-pick-author">— o gerente</footer>
+          </blockquote>
+        </div>
+        <a class="vhs-cover" href="movie.html"
+          ><span class="vhs-cover-top" aria-hidden="true"
+            ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
+          ><span class="vhs-cover-poster-night"
+            ><span class="badge-reserved">Reservada</span
+            ><span
+              class="vhs-cover-poster-title-archivo"
+              aria-hidden="true"
+              >Blade Runner</span
+            ></span
+          ><span class="vhs-cover-label"
+            ><span class="vhs-cover-title">Blade Runner</span
+            ><span class="vhs-cover-meta">Ficção · M/16</span></span
+          ></a
+        >
+        <div class="tech-specs">
+          <h3 class="eyebrow">Ficha técnica</h3>
+          <dl class="data-list">
+            <div>
+              <dt>Género</dt>
+              <dd>Ficção científica</dd>
+            </div>
+            <div>
+              <dt>Classificação</dt>
+              <dd>M/16</dd>
+            </div>
+            <div>
+              <dt>Ano</dt>
+              <dd>1982</dd>
+            </div>
+            <div>
+              <dt>Cópias</dt>
+              <dd>2 de 4 disponíveis</dd>
+            </div>
+          </dl>
+          <a class="button-small" href="movie.html">Alugar cassete</a>
+        </div>
+      </section>
+
+      <section
+        class="section-no-top"
+        aria-labelledby="title-auction"
+      >
+        <div class="auction-band">
+          <div class="auction-band-text">
+            <p class="eyebrow-mustard">Leilão de cassetes raras</p>
+            <h2 class="title-h2" id="title-auction">
+              Raridades com contagem decrescente.
+            </h2>
+            <p>
+              Edições esgotadas e cassetes de colecionador. Licita com o teu
+              número de sócio antes que o relógio chegue a zero.
+            </p>
+            <a class="button-mustard" href="auction.html"
+              >Ver leilões ativos</a
+            >
+          </div>
+          <ul class="auction-band-cards" role="list">
+            <li>
+              <article class="auction-card">
+                <div class="auction-card-cover-pink" aria-hidden="true">
+                  Edição rara
+                </div>
+                <h3 class="auction-card-title">Poltergeist (1982)</h3>
+                <div class="auction-card-values">
+                  <div>
+                    <p class="mono-tag">Licitação atual</p>
+                    <p class="auction-card-price">45 €</p>
+                  </div>
+                </div>
+                <p class="auction-card-ends">Termina em 02:14:35</p>
+                <a class="button-small-wide" href="login.html"
+                  >Licitar</a
+                >
+              </article>
+            </li>
+            <li>
+              <article class="auction-card">
+                <div class="auction-card-cover-teal" aria-hidden="true">
+                  1.ª Edição
+                </div>
+                <h3 class="auction-card-title">Tron (1982)</h3>
+                <div class="auction-card-values">
+                  <div>
+                    <p class="mono-tag">Licitação atual</p>
+                    <p class="auction-card-price">60 €</p>
+                  </div>
+                </div>
+                <p class="auction-card-ends">Termina em 05:48:12</p>
+                <a class="button-small-wide" href="login.html"
+                  >Licitar</a
+                >
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section-no-top"
+        aria-labelledby="title-member"
+      >
+        <div class="member-band">
+          <div
+            class="member-card"
+            role="img"
+            aria-label="Cartão de sócio de Nome do sócio, número 0042"
+          >
+            <div class="member-card-header">
+              <img class="tape-icon" src="images/tape.svg" alt="" /><span
+                >WOOGIE BOOGIE VIDEO CLUB</span
+              ><span>SÓCIO</span>
+            </div>
+            <div class="member-card-stripes">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="member-card-title">Cartão de sócio</p>
+            <div class="member-card-data">
+              <div>
+                <span class="member-card-label">Nome</span
+                ><span class="member-card-value">Nome do sócio</span>
+              </div>
+              <div>
+                <span class="member-card-label">Nº de sócio</span
+                ><span class="member-card-value-mono"
+                  >0042</span
+                >
+              </div>
+            </div>
+            <div class="member-card-footer">
+              <span class="barcode"></span>
+              <div class="member-card-expiry">
+                <span class="member-card-label">Válido até</span>12/27
+              </div>
+            </div>
+          </div>
+          <div class="member-band-text">
+            <p class="eyebrow">Cartão de sócio</p>
+            <h2 class="title-h2" id="title-member">
+              Torna-te sócio do clube.
+            </h2>
+            <ul class="square-list" role="list">
+              <li>
+                <span class="square-red"></span>Reserva cassetes em segundos
+                com o teu número de sócio
+              </li>
+              <li>
+                <span class="square-mustard"></span>Licita nos leilões de
+                cassetes raras
+              </li>
+              <li>
+                <span class="square-teal"></span>Consulta o teu histórico de
+                alugueres
+              </li>
+            </ul>
+            <a class="button" href="request-card.html">Pedir cartão</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-no-top"
+        aria-labelledby="title-vcr"
+      >
+        <div class="player-rental">
+          <div
+            class="vcr"
+            role="img"
+            aria-label="Ilustração de um leitor de vídeo VHS"
+          >
+            <span class="vcr-slot"></span>
+            <span class="vcr-screen">12:00</span>
+            <span class="vcr-buttons"><span></span><span></span></span>
+            <span class="vcr-lights"
+              ><span></span><span></span><span></span
+            ></span>
+          </div>
+          <div class="player-rental-text">
+            <p class="eyebrow">Aluguer especial</p>
+            <h2 class="title-h2" id="title-vcr">
+              Fim de semana de cinema.
+            </h2>
+            <p>
+              Aluga o leitor de vídeo e leva duas cassetes para casa. De sexta a
+              segunda, com tudo o que precisas para a sessão.
+            </p>
+            <div class="button-group-center">
+              <span class="badge-available">Disponível</span>
+              <a class="button-mustard-small" href="counter.html"
+                >Reservar leitor</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img
+                class="logo-icon"
+                src="images/tape.svg"
+                alt=""
+              /><span class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="member-card.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="member-card.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

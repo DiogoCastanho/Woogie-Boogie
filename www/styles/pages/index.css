@@ -1,0 +1,627 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — index.css
+   Home page only (index.html), in page order.
+   ========================================================================== */
+
+/* ---------- Warning stripe ---------- */
+.warning-stripe {
+  background: var(--color-mustard);
+  border-bottom: var(--stroke);
+  padding: 10px var(--gutter);
+  text-align: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.56px;
+}
+
+/* ---------- Showcase ---------- */
+.showcase {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding-block: 84px;
+}
+
+.showcase-text {
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+}
+
+.store-chip {
+  padding: 8px 16px;
+  border: var(--stroke-thin);
+  border-radius: 999px;
+  background: var(--color-white);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1.2px;
+}
+
+.showcase-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -1.52px;
+  line-height: 1.05;
+  font-size: 76px;
+}
+
+.showcase-lead {
+  font-size: 18px;
+  line-height: 1.55;
+  max-width: 612px;
+}
+
+/* ---------- Button group ---------- */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ---------- Showcase ---------- */
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.numbers div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.numbers dt {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.32px;
+  text-transform: uppercase;
+}
+
+.numbers dd {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.showcase-window {
+  position: relative;
+  min-height: 460px;
+}
+
+/* ---------- VHS cover ---------- */
+a.vhs-cover-small:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.vhs-cover-small {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 180px;
+  padding: 8px;
+  background: var(--color-ink);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 rgba(29, 26, 43, 0.35);
+  text-decoration: none;
+  color: var(--color-ink);
+  transition: transform 0.18s ease;
+}
+
+/* ---------- Showcase ---------- */
+.showcase-window .vhs-cover-small {
+  position: absolute;
+}
+
+.showcase-window .vhs-cover-small:nth-child(1) {
+  left: 0;
+  top: 70px;
+  transform: rotate(-4deg);
+}
+
+.showcase-window a.vhs-cover-small:hover {
+  transform: translateY(-8px);
+}
+
+/* ---------- VHS cover ---------- */
+.vhs-cover-small .vhs-cover-top {
+  font-size: 8px;
+}
+
+.vhs-cover-small .vhs-cover-poster-title-long-righteous {
+  font-size: 15.2px;
+}
+
+/* ---------- Showcase ---------- */
+.showcase-window .vhs-cover-small:nth-child(2) {
+  left: 36%;
+  top: 0;
+  z-index: 1;
+}
+
+/* ---------- VHS cover ---------- */
+.vhs-cover-small .vhs-cover-poster-title-long-bungee {
+  font-size: 15.2px;
+}
+
+/* ---------- Showcase ---------- */
+.showcase-window .vhs-cover-small:nth-child(3) {
+  right: 0;
+  top: 96px;
+  transform: rotate(4deg);
+}
+
+/* ---------- VHS cover ---------- */
+.vhs-cover-small .vhs-cover-poster-title-archivo {
+  font-size: 18.4px;
+}
+
+/* ---------- Section header ---------- */
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+/* ---------- Text links ---------- */
+.arrow-link {
+  font-weight: 700;
+  color: var(--color-night);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.arrow-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- VHS cover ---------- */
+.vhs-cover-poster-paper {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-white);
+  color: var(--color-red);
+}
+
+.vhs-cover-poster-paper .badge-new {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-beige {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-paper-dark);
+  color: var(--color-ink);
+}
+
+.vhs-cover-poster-beige .badge-available {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-title-long-abril {
+  font-size: 19.2px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: "Abril Fatface", serif;
+}
+
+.vhs-cover-poster-mustard .badge-rented {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+/* ---------- Manager's pick ---------- */
+.manager-pick {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: 0 72px;
+  display: grid;
+  grid-template-columns: 1.5fr auto 1fr;
+  align-items: center;
+  gap: 36px;
+}
+
+.manager-pick-note {
+  padding: 40px;
+  background: var(--color-mustard);
+  border: var(--stroke);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.manager-pick-eyebrow {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.82px;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  margin-bottom: 18px;
+}
+
+.manager-pick blockquote {
+  margin: 0;
+}
+
+.manager-pick-quote {
+  font-family: var(--font-marker);
+  font-size: 28px;
+  line-height: 1.45;
+}
+
+.manager-pick-author {
+  margin-top: 16px;
+  font-family: var(--font-marker);
+  font-size: 18px;
+}
+
+.tech-specs {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+}
+
+/* ---------- Buttons ---------- */
+.button-small:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-small:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-small {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+/* ---------- Manager's pick ---------- */
+.tech-specs .button-small {
+  justify-self: start;
+}
+
+/* ---------- Auction band ---------- */
+.auction-band {
+  background: var(--color-night);
+  border-radius: var(--radius-xl);
+  color: var(--color-paper);
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 56px;
+}
+
+.auction-band-text {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+}
+
+.auction-band-text p:not(.eyebrow-mustard) {
+  max-width: 576px;
+}
+
+.auction-band-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  color: var(--color-ink);
+}
+
+/* ---------- Member card band ---------- */
+.member-band {
+  background: var(--color-paper-dark);
+  border-radius: var(--radius-xl);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 64px;
+  align-items: center;
+  padding: 56px;
+}
+
+.member-band-text {
+  display: grid;
+  gap: 18px;
+  justify-items: start;
+}
+
+/* ---------- Square list (bullets with coloured squares) ---------- */
+.square-list {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+}
+
+.square-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* ---------- VCR rental ---------- */
+.player-rental {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: none;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 48px;
+}
+
+/* VCR illustration */
+.vcr {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 340 / 130;
+  background: var(--color-ink);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.vcr-slot {
+  position: absolute;
+  left: 7%;
+  top: 22%;
+  width: 52%;
+  height: 22%;
+  background: var(--color-night);
+  border: 2px solid #3b3e78;
+  border-radius: 6px;
+}
+
+.vcr-slot::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 40%;
+  height: 3px;
+  background: var(--color-paper);
+  border-radius: 2px;
+}
+
+.vcr-screen {
+  position: absolute;
+  right: 7%;
+  top: 18%;
+  padding: 4px 10px;
+  background: var(--color-teal);
+  border: 2px solid var(--color-ink);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-ink);
+}
+
+.vcr-buttons {
+  position: absolute;
+  left: 7%;
+  bottom: 18%;
+  display: flex;
+  gap: 6px;
+}
+
+.vcr-buttons span {
+  width: 26px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--color-paper-dark);
+}
+
+.vcr-lights {
+  position: absolute;
+  right: 7%;
+  bottom: 18%;
+  display: flex;
+  gap: 6px;
+}
+
+.vcr-lights span {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.vcr-lights span:nth-child(1) {
+  background: var(--color-red);
+}
+
+.vcr-lights span:nth-child(2) {
+  background: var(--color-mustard);
+}
+
+.vcr-lights span:nth-child(3) {
+  background: var(--color-paper);
+}
+
+/* ---------- VCR rental ---------- */
+.player-rental-text {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+/* ==========================================================================
+   Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .manager-pick {
+    grid-template-columns: 1fr auto;
+  }
+
+  .manager-pick .tech-specs {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 960px) {
+  .showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase-window {
+    min-height: 380px;
+    max-width: 520px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .auction-band {
+    grid-template-columns: 1fr;
+  }
+
+  .member-band {
+    grid-template-columns: 1fr;
+  }
+
+  .player-rental {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .showcase {
+    padding-block: 40px;
+  }
+
+  .showcase-title {
+    font-size: 40px;
+  }
+
+  .manager-pick {
+    padding-block: 0 40px;
+  }
+
+  .manager-pick-quote {
+    font-size: 20px;
+  }
+
+  .auction-band {
+    padding: 28px;
+  }
+
+  .member-band {
+    padding: 28px;
+  }
+
+  .player-rental {
+    padding: 24px;
+  }
+
+  .numbers {
+    gap: 24px;
+  }
+
+  .showcase-window {
+    min-height: 320px;
+  }
+
+  .showcase-window .vhs-cover-small {
+    width: 128px;
+  }
+
+  .showcase-window .vhs-cover-small .vhs-cover-poster-title-long-righteous {
+    font-size: 15.2px;
+  }
+
+  .showcase-window .vhs-cover-small .vhs-cover-title {
+    font-size: 12px;
+  }
+
+  .showcase-window .vhs-cover-small:nth-child(2) {
+    left: 30%;
+  }
+
+  .showcase-window .vhs-cover-small .vhs-cover-poster-title-long-bungee {
+    font-size: 15.2px;
+  }
+
+  .showcase-window .vhs-cover-small .vhs-cover-poster-title-archivo {
+    font-size: 15.2px;
+  }
+
+  .manager-pick {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .manager-pick-note {
+    padding: 24px;
+  }
+
+  .auction-band-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .member-band {
+    gap: 28px;
+  }
+}

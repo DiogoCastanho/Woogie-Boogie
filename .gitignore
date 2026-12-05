@@ -1,0 +1,20 @@
+# Dependencies (reinstalled with `npm install`)
+node_modules/
+
+# Environment variables and secrets (database passwords, etc.)
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
