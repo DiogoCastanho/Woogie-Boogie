@@ -1,7 +1,7 @@
 # Woogie Boogie Video Club — Phase 1 (static part)
 
 Blockbuster Project · Web Programming 2026/2027
-Authors: Diogo Castanho (no. XXXXX) and Afonso Costa (no. XXXXX)
+Authors: Diogo Castanho and Afonso Costa
 
 ## How to run
 
