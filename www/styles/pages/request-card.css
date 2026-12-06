@@ -10,6 +10,13 @@
   gap: 12px;
 }
 
+.field-names {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 6px;
+}
+
 /* ---------- Auth layout (Log in / Request card / Reset password) ---------- */
 .auth-alternative-text {
   display: flex;

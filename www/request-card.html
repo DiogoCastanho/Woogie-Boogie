@@ -33,18 +33,13 @@
             class="logo-dark-large"
             href="index.html"
             aria-label="Woogie Boogie Video Club — página inicial"
-            ><img
-              class="logo-icon"
-              src="images/tape.svg"
-              alt=""
-            /><span class="logo-text"
+            ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+              class="logo-text"
               ><span class="logo-name">Woogie Boogie</span
               ><span class="logo-sub">VIDEO CLUB</span></span
             ></a
           >
-          <h1 class="auth-title" id="title-auth">
-            Torna-te sócio do clube.
-          </h1>
+          <h1 class="auth-title" id="title-auth">Torna-te sócio do clube.</h1>
           <p class="marker">é grátis e leva um minuto</p>
           <div
             class="member-card"
@@ -67,9 +62,7 @@
               </div>
               <div>
                 <span class="member-card-label">Nº de sócio</span
-                ><span class="member-card-value-mono"
-                  >_ _ _ _</span
-                >
+                ><span class="member-card-value-mono">_ _ _ _</span>
               </div>
             </div>
             <div class="member-card-footer">
@@ -87,17 +80,35 @@
         </section>
         <section class="auth-form" aria-labelledby="title-form">
           <h2 class="eyebrow" id="title-form">Pedir cartão</h2>
-          <form class="form" action="cartao-socio.html" method="get">
+          <form class="form" action="member-card.html" method="get">
             <div class="field">
-              <label class="field-label" for="name">Nome completo</label>
-              <input
-                class="field-input"
-                id="name"
-                name="name"
-                autocomplete="name"
-                placeholder="O teu nome"
-                required
-              />
+              <div class="field-names">
+                <div class="field-name-item">
+                  <label class="field-label" for="firstName"
+                    >Primeiro nome</label
+                  >
+                  <input
+                    class="field-input"
+                    id="firstName"
+                    name="firstName"
+                    autocomplete="name"
+                    placeholder="O teu nome"
+                    required
+                  />
+                </div>
+
+                <div class="field-name-item">
+                  <label class="field-label" for="lastName">Último nome</label>
+                  <input
+                    class="field-input"
+                    id="lastName"
+                    name="lastName"
+                    autocomplete="name"
+                    placeholder="O teu último nome"
+                    required
+                  />
+                </div>
+              </div>
             </div>
             <div class="field">
               <label class="field-label" for="email">Email</label>
@@ -156,9 +167,7 @@
               ></i>
               Aceito as regras de aluguer e devolução</label
             >
-            <button class="button-wide" type="submit">
-              Pedir cartão
-            </button>
+            <button class="button-wide" type="submit">Pedir cartão</button>
           </form>
           <div class="auth-alternative-text">
             <p>
