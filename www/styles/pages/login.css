@@ -1,0 +1,15 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — login.css
+   login.html only, in page order.
+   ========================================================================== */
+
+/* ---------- Auth layout (Log in / Request card / Reset password) ---------- */
+.auth-alternative {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 2px solid rgba(29, 26, 43, 0.15);
+}

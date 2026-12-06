@@ -1,0 +1,31 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — request-card.css
+   request-card.html only, in page order.
+   ========================================================================== */
+
+/* ---------- Forms ---------- */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ---------- Auth layout (Log in / Request card / Reset password) ---------- */
+.auth-alternative-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 2px solid rgba(29, 26, 43, 0.15);
+}
+
+/* ==========================================================================
+   Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 520px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

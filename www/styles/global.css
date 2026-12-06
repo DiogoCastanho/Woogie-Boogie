@@ -1,0 +1,1731 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — global.css
+   Everything shared by more than one page, in the order it appears on a
+   page: foundations → header → content → footer → responsive.
+   Each element uses a single class that holds all of its styles
+   (e.g. .button-mustard = a full button in mustard).
+   What is unique to a single page lives in pages/<page>.css.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Tokens
+   ========================================================================== */
+:root {
+  --color-paper: #f4ead5;
+  --color-paper-dark: #e7d8b8;
+  --color-ink: #1d1a2b;
+  --color-red: #e5432d;
+  --color-mustard: #f4b93a;
+  --color-teal: #1f9e9a;
+  --color-pink: #ee6fa3;
+  --color-night: #26295c;
+  --color-white: #fffdf7;
+  --font-display: "Archivo Black", "Arial Black", sans-serif;
+  --font-text: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
+  --font-marker: "Permanent Marker", cursive;
+  --stroke: 2.5px solid var(--color-ink);
+  --stroke-thin: 2px solid var(--color-ink);
+  --shadow: 4px 4px 0 var(--color-ink);
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 18px;
+  --radius-xl: 24px;
+  --max-width: 1280px;
+  --gutter: 80px;
+  --nav-height: 82px;
+}
+
+/* ==========================================================================
+   2. Reset
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+}
+
+*::before {
+  box-sizing: border-box;
+}
+
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+input {
+  font: inherit;
+  color: inherit;
+}
+
+select {
+  font: inherit;
+  color: inherit;
+}
+
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+ul[role="list"] {
+  list-style: none;
+  padding: 0;
+}
+
+/* ==========================================================================
+   3. Accessibility
+   ========================================================================== */
+:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 200;
+  padding: 10px 16px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  background: var(--color-mustard);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* ==========================================================================
+   4. Typography
+   ========================================================================== */
+.title-h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -1.28px;
+  line-height: 1.05;
+  font-size: 64px;
+}
+
+.title-h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.92px;
+  line-height: 1.05;
+  font-size: 46px;
+}
+
+.title-h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.64px;
+  line-height: 1.05;
+  font-size: 32px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.82px;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+
+.eyebrow-mustard {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.82px;
+  text-transform: uppercase;
+  color: var(--color-mustard);
+}
+
+.mono-tag {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.32px;
+  text-transform: uppercase;
+}
+
+.marker {
+  font-family: var(--font-marker);
+  font-size: 24px;
+  color: var(--color-night);
+  line-height: 1.3;
+}
+
+.marker-red {
+  font-family: var(--font-marker);
+  font-size: 24px;
+  color: var(--color-red);
+  line-height: 1.3;
+}
+
+.lead-text {
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.muted-text {
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   5. Layout
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: 72px;
+}
+
+.section-no-top {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: 0 72px;
+}
+
+/* ==========================================================================
+   6. Header
+   ========================================================================== */
+/* ---------- Logo ---------- */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--color-paper);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: -0.22px;
+}
+
+.logo-sub {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 4.62px;
+  color: var(--color-mustard);
+  margin-top: 5px;
+}
+
+.logo-dark-large {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.logo-dark-large .logo-sub {
+  color: var(--color-red);
+}
+
+.logo-dark-large .logo-icon {
+  width: 96px;
+  height: 52px;
+}
+
+.logo-dark-large .logo-name {
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+/* Tape drawing used by the logo and the member card */
+.logo-icon {
+  width: 70px;
+  height: 38px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.tape-icon {
+  display: block;
+}
+
+/* ---------- Navigation bar ---------- */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color-night);
+  color: var(--color-paper);
+}
+
+.nav-inner {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: var(--nav-height);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.nav-link {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.nav-link:hover {
+  background: rgba(255, 253, 247, 0.12);
+}
+
+.nav-link[aria-current="page"] {
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.nav-menu-button {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-mustard);
+  border: var(--stroke-thin);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+}
+
+.nav-menu-button i {
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* ---------- Mobile menu (side panel) ---------- */
+.menu-mobile {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-night);
+  color: var(--color-paper);
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  visibility: hidden;
+}
+
+.menu-mobile.open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.menu-mobile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+}
+
+.menu-mobile-close {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-paper);
+  border: var(--stroke-thin);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+}
+
+.menu-mobile-close i {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.menu-mobile-links {
+  list-style: none;
+  padding: 24px 20px;
+  margin: 0;
+}
+
+.menu-mobile-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 253, 247, 0.15);
+  font-family: var(--font-display);
+  font-size: 30px;
+  text-decoration: none;
+}
+
+.menu-mobile-links a span {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-mustard);
+}
+
+.menu-mobile-links a[aria-current="page"] {
+  color: var(--color-mustard);
+}
+
+.menu-mobile-footer {
+  margin-top: auto;
+  padding: 0 20px 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.menu-mobile-note {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.32px;
+  text-transform: uppercase;
+  color: var(--color-mustard);
+}
+
+/* ==========================================================================
+   7. Page structure
+   ========================================================================== */
+/* ---------- Page header ---------- */
+.page-header {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: 48px 28px;
+}
+
+.page-header-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 24px;
+  row-gap: 4px;
+  margin-top: 6px;
+}
+
+/* ---------- Breadcrumbs ---------- */
+.breadcrumbs {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.56px;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+}
+
+.breadcrumbs li + li::before {
+  content: "/";
+  margin-right: 6px;
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Back link ---------- */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.56px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.back:hover span {
+  text-decoration: underline;
+}
+
+.back i {
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* ---------- Section header ---------- */
+.section-header-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.92px;
+  line-height: 1.05;
+  font-size: 46px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+/* ==========================================================================
+   8. Actions
+   ========================================================================== */
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.nav-login:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-wide:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-mustard:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-small-wide:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-mustard-small:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.nav-login:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-wide:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-mustard:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-small-wide:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-mustard-small:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-mustard {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.nav-login {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.button-mustard-small {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.button-wide {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+  width: 100%;
+}
+
+.button-small-wide {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+  width: 100%;
+}
+
+/* ---------- Button group ---------- */
+.button-group-center {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+}
+
+/* ---------- Text links ---------- */
+.link {
+  color: var(--color-red);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   9. Labels
+   ========================================================================== */
+/* ---------- Badges (stickers) ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-white);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.badge-available {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-teal);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.badge-rented {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-red);
+  color: var(--color-white);
+  white-space: nowrap;
+}
+
+.badge-reserved {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.badge-new {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-pink);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+/* ---------- Pills / chips ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.chip {
+  display: inline-block;
+  padding: 7px 16px;
+  border: var(--stroke-thin);
+  border-radius: 999px;
+  background: var(--color-white);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: var(--color-paper-dark);
+}
+
+.chip[aria-current="true"] {
+  background: var(--color-mustard);
+}
+
+.chip-active {
+  background: var(--color-mustard);
+}
+
+/* ==========================================================================
+   10. Containers
+   ========================================================================== */
+/* ---------- Shelf: band with a blue plank underneath ---------- */
+.shelf {
+  position: relative;
+  background: var(--color-paper-dark);
+  border-radius: var(--radius-xl);
+  padding: 28px 24px 0;
+  overflow: hidden;
+}
+
+.shelf::after {
+  content: "";
+  display: block;
+  height: 18px;
+  margin-inline: -24px;
+  background: var(--color-night);
+}
+
+/* ---------- Slider: scrolling row of items (used on mobile) ---------- */
+.cover-row > * {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+/* ---------- Cover row: row of VHS covers on a shelf ---------- */
+.cover-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  list-style: none;
+  margin: 0;
+  padding: 0 4px 28px;
+  justify-content: space-between;
+}
+
+/* ==========================================================================
+   11. Store items
+   ========================================================================== */
+/* ---------- VHS cover ---------- */
+.vhs-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 200px;
+  padding: 8px;
+  background: var(--color-ink);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 rgba(29, 26, 43, 0.35);
+  text-decoration: none;
+  color: var(--color-ink);
+  transition: transform 0.18s ease;
+}
+
+a.vhs-cover:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.vhs-cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px;
+  padding-inline: 2px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 9px;
+  letter-spacing: 0.9px;
+  color: var(--color-paper);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.vhs-cover-top span:last-child {
+  color: var(--color-mustard);
+  font-size: 10px;
+}
+
+.vhs-cover-poster-mustard {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+}
+
+.vhs-cover-poster-teal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-teal);
+  color: var(--color-ink);
+}
+
+.vhs-cover-poster-night {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+.vhs-cover-poster-ink {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 184 / 200;
+  padding: 44px 12px 16px;
+  border-radius: 6px;
+  text-align: center;
+  background: var(--color-ink);
+  color: var(--color-white);
+}
+
+.vhs-cover-poster-mustard .badge-available {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-teal .badge-available {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-night .badge-reserved {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-ink .badge-available {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+}
+
+.vhs-cover-poster-title-archivo {
+  font-size: 25.6px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: "Archivo Black", sans-serif;
+}
+
+.vhs-cover-poster-title-anton {
+  font-size: 25.6px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: "Anton", sans-serif;
+}
+
+.vhs-cover-poster-title-long-righteous {
+  font-size: 19.2px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: "Righteous", sans-serif;
+}
+
+.vhs-cover-poster-title-long-bungee {
+  font-size: 19.2px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: "Bungee", sans-serif;
+}
+
+.vhs-cover-label {
+  display: block;
+  padding: 10px 10px 12px;
+  background: var(--color-paper);
+  border-radius: 6px;
+}
+
+.vhs-cover-title {
+  display: block;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.vhs-cover-meta {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.44px;
+  text-transform: uppercase;
+}
+
+.vhs-cover-large .vhs-cover-poster-title-long-righteous {
+  font-size: 32px;
+}
+
+.vhs-cover-large .vhs-cover-poster-title-long-bungee {
+  font-size: 32px;
+}
+
+.vhs-cover-large .vhs-cover-poster-title-long-abril {
+  font-size: 32px;
+}
+
+/* ---------- Auction card ---------- */
+.auction-card {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}
+
+.auction-card-cover-teal {
+  display: grid;
+  place-items: center;
+  min-height: 126px;
+  margin-bottom: 6px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-teal);
+  color: var(--color-ink);
+}
+
+.auction-card-cover-pink {
+  display: grid;
+  place-items: center;
+  min-height: 126px;
+  margin-bottom: 6px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-pink);
+  color: var(--color-ink);
+}
+
+.auction-card-title {
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.auction-card-values {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.auction-card-price {
+  font-family: var(--font-display);
+  font-size: 30px;
+  color: var(--color-night);
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.auction-card-ends {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  color: var(--color-red);
+  text-transform: uppercase;
+}
+
+.auction-card .button-small-wide {
+  margin-top: 6px;
+}
+
+/* ---------- Member card ---------- */
+.member-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 360 / 226;
+  padding: 16px 20px;
+  background: var(--color-night);
+  color: var(--color-paper);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+}
+
+.member-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 2.2px;
+}
+
+.member-card-header .tape-icon {
+  width: 38px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+.member-card-header span:last-child {
+  margin-left: auto;
+  color: var(--color-mustard);
+  font-size: 9px;
+  letter-spacing: 1.08px;
+}
+
+.member-card-stripes {
+  display: grid;
+  gap: 2px;
+  margin-block: 2px 6px;
+}
+
+.member-card-stripes span {
+  height: 3px;
+}
+
+.member-card-stripes span:nth-child(1) {
+  background: var(--color-red);
+}
+
+.member-card-stripes span:nth-child(2) {
+  background: var(--color-mustard);
+}
+
+.member-card-stripes span:nth-child(3) {
+  background: var(--color-teal);
+}
+
+.member-card-title {
+  font-family: var(--font-marker);
+  font-size: 26px;
+  color: var(--color-mustard);
+  line-height: 1.2;
+}
+
+.member-card-data {
+  display: flex;
+  gap: 28px;
+}
+
+.member-card-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.member-card-value {
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.member-card-value-mono {
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+  letter-spacing: 1.12px;
+}
+
+.member-card-number-highlight {
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+  letter-spacing: 1.12px;
+  padding: 4px 8px;
+  border: 1.5px dashed var(--color-mustard);
+  border-radius: 4px;
+}
+
+.member-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: auto;
+}
+
+.member-card-expiry {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* ---------- Barcode (member card and booking receipt) ---------- */
+.barcode {
+  width: 120px;
+  height: 30px;
+  padding: 6px 8px;
+  background: var(--color-white);
+  border-radius: 4px;
+}
+
+.barcode::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-ink) 0 2px,
+    transparent 2px 4px,
+    var(--color-ink) 4px 5px,
+    transparent 5px 7px,
+    var(--color-ink) 7px 10px,
+    transparent 10px 12px
+  );
+}
+
+/* ==========================================================================
+   12. Lists
+   ========================================================================== */
+/* ---------- Data list (label / value pairs) ---------- */
+.data-list {
+  display: grid;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.data-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.data-list dd {
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ---------- Square list (bullets with coloured squares) ---------- */
+.square-red {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin-top: 5px;
+  border: var(--stroke-thin);
+  border-radius: 3px;
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.square-mustard {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin-top: 5px;
+  border: var(--stroke-thin);
+  border-radius: 3px;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+}
+
+.square-teal {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin-top: 5px;
+  border: var(--stroke-thin);
+  border-radius: 3px;
+  background: var(--color-teal);
+  color: var(--color-ink);
+}
+
+.square-pink {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin-top: 5px;
+  border: var(--stroke-thin);
+  border-radius: 3px;
+  background: var(--color-pink);
+  color: var(--color-ink);
+}
+
+/* ==========================================================================
+   13. Forms
+   ========================================================================== */
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+/* ---------- Field ---------- */
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field-label {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.32px;
+  text-transform: uppercase;
+}
+
+.field-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-m);
+  background: var(--color-white);
+}
+
+.field-input::placeholder {
+  color: #6e6879;
+}
+
+/* ---------- Select (with Lucide chevron-down icon) ---------- */
+select.field-input {
+  appearance: none;
+  padding-right: 40px;
+}
+
+.select {
+  position: relative;
+  display: block;
+}
+
+.select-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* ---------- Checkbox (with Lucide check icon) ---------- */
+.checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.checkbox input {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: var(--stroke-thin);
+  border-radius: 4px;
+  background: var(--color-white);
+  cursor: pointer;
+}
+
+.checkbox input:checked {
+  background: var(--color-teal);
+}
+
+.checkbox-icon {
+  position: absolute;
+  left: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  line-height: 1;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.checkbox input:checked + .checkbox-icon {
+  visibility: visible;
+}
+
+/* ---------- Auth layout (Log in / Request card / Reset password) ---------- */
+.auth {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: center;
+  min-height: 100vh;
+  padding-block: 48px;
+}
+
+.auth-brand {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+}
+
+.auth-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -1.04px;
+  line-height: 1.05;
+  font-size: 52px;
+}
+
+.auth-form {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 20px;
+  padding: 36px;
+  max-width: 560px;
+  width: 100%;
+  justify-self: end;
+}
+
+/* ==========================================================================
+   14. Footer
+   ========================================================================== */
+.footer {
+  background: var(--color-night);
+  color: var(--color-paper);
+  padding-block: 56px 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(3, 1fr);
+  gap: 32px;
+}
+
+.footer-title {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 1.68px;
+  color: var(--color-mustard);
+  margin-bottom: 12px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.footer-list a {
+  text-decoration: none;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+}
+
+.footer-copyright {
+  margin-top: 40px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* ==========================================================================
+   15. Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-link {
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 960px) {
+  .auth {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 40px;
+  }
+
+  .auth-form {
+    justify-self: stretch;
+    max-width: none;
+  }
+}
+
+@media (max-width: 860px) {
+  :root {
+    --nav-height: 68px;
+  }
+
+  .nav .logo-icon {
+    width: 58px;
+    height: 32px;
+  }
+
+  .nav .logo-name {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-login {
+    display: none;
+  }
+
+  .nav-menu-button {
+    display: inline-flex;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --gutter: 20px;
+  }
+
+  .title-h1 {
+    font-size: 40px;
+  }
+
+  .title-h2 {
+    font-size: 28px;
+  }
+
+  .title-h3 {
+    font-size: 22px;
+  }
+
+  .marker {
+    font-size: 18px;
+  }
+
+  .marker-red {
+    font-size: 18px;
+  }
+
+  .section {
+    padding-block: 40px;
+  }
+
+  .section-no-top {
+    padding-block: 0 40px;
+  }
+
+  .section-header-title {
+    font-size: 28px;
+  }
+
+  .auth-title {
+    font-size: 36px;
+  }
+
+  .auth-form {
+    padding: 24px;
+  }
+
+  .logo-dark-large .logo-icon {
+    width: 70px;
+    height: 38px;
+  }
+
+  .logo-dark-large .logo-name {
+    font-size: 24px;
+  }
+
+  .cover-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 520px) {
+  .page-header {
+    padding-block: 32px 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  *::before {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

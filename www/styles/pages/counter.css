@@ -1,0 +1,210 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — counter.css
+   Counter page only (counter.html), in page order.
+   ========================================================================== */
+
+/* ---------- Layout: slip items · booking summary ---------- */
+.counter-grid {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 40px;
+  align-items: start;
+  padding-bottom: 72px;
+}
+
+.counter-grid h2 {
+  margin-bottom: 20px;
+}
+
+/* ---------- Items on the rental slip ---------- */
+.slip-list {
+  display: grid;
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.slip-item {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: 14px;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 20px 16px 16px;
+}
+
+.slip-item-poster-night {
+  background: var(--color-night);
+  color: var(--color-white);
+  flex: 0 0 90px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+
+.slip-item-info {
+  flex: 1;
+  display: grid;
+  gap: 6px;
+}
+
+.slip-item-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.slip-item-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.slip-item-remove {
+  align-self: center;
+  padding: 8px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: var(--color-red);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.slip-item-remove:hover {
+  text-decoration: underline;
+}
+
+.slip-item-poster-teal {
+  background: var(--color-teal);
+  color: var(--color-ink);
+  flex: 0 0 90px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+
+.slip-item-poster-mustard {
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  flex: 0 0 90px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+
+/* ---------- Booking summary ---------- */
+.booking-summary {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+}
+
+/* ---------- Data list (label / value pairs) ---------- */
+.data-list-row {
+  display: grid;
+  gap: 10px;
+  font-size: 15px;
+  padding-bottom: 14px;
+  border-bottom: var(--stroke-thin);
+}
+
+.data-list-row > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.data-list-row dd {
+  font-weight: 700;
+  text-align: right;
+}
+
+.data-list-totals {
+  display: grid;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.data-list-totals > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.data-list-totals dd {
+  font-weight: 700;
+  text-align: right;
+}
+
+.data-list-total {
+  align-items: baseline;
+  margin-top: 6px;
+}
+
+.data-list-total dt {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.data-list-total dd {
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: var(--color-night);
+}
+
+/* ==========================================================================
+   Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .counter-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .slip-item {
+    flex-wrap: wrap;
+  }
+
+  .slip-item-poster-night {
+    flex-basis: 70px;
+    height: 96px;
+  }
+
+  .slip-item-poster-teal {
+    flex-basis: 70px;
+    height: 96px;
+  }
+
+  .slip-item-poster-mustard {
+    flex-basis: 70px;
+    height: 96px;
+  }
+}

@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Catálogo de cassetes VHS dos anos 80, organizado por prateleiras de género."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&family=Abril+Fatface&family=Anton&family=Bowlby+One&family=Bungee&family=Limelight&family=Righteous&family=Staatliches&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/pages/catalog.css" />
+    <script src="scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li>
+              <a class="nav-link" href="catalog.html" aria-current="page"
+                >Catálogo</a
+              >
+            </li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li>
+              <a class="nav-link" href="member-card.html">Cartão de sócio</a>
+            </li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <a class="nav-login" href="login.html"
+          >Login</a
+        >
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html" aria-current="page"
+              >Catálogo<span>02</span></a
+            >
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="member-card.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="login.html"
+          >Entrar com o nº de sócio</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <header class="page-header">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Catálogo</li>
+          </ol>
+        </nav>
+        <div class="page-header-title">
+          <h1 class="title-h1">Catálogo</h1>
+          <p class="marker">28 cassetes nas prateleiras</p>
+        </div>
+      </header>
+
+      <section class="container" aria-label="Pesquisa e filtros">
+        <form class="filters" action="catalogo.html" method="get" role="search">
+          <div class="filters-search">
+            <label class="field-label" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              name="q"
+              type="search"
+              placeholder="Título, ator ou realizador…"
+            />
+          </div>
+          <div class="field">
+            <label class="field-label" for="rating">Classificação</label>
+            <span class="select"
+              ><select class="field-input" id="rating" name="rating">
+                <option value="">Todas</option>
+                <option>M/6</option>
+                <option>M/12</option>
+                <option>M/16</option>
+                <option>M/18</option></select
+              ><i class="select-icon icon-chevron-down" aria-hidden="true"></i
+            ></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="sort">Ordenar por</label>
+            <span class="select"
+              ><select class="field-input" id="sort" name="sort">
+                <option value="recent">Mais recentes</option>
+                <option value="title">Título (A–Z)</option>
+                <option value="year">Ano de estreia</option>
+                <option value="available">
+                  Mais cópias disponíveis
+                </option></select
+              ><i class="select-icon icon-chevron-down" aria-hidden="true"></i
+            ></span>
+          </div>
+          <label class="filters-available"
+            ><input type="checkbox" name="available" checked /><i
+              class="checkbox-icon icon-check"
+              aria-hidden="true"
+            ></i>
+            Só disponíveis</label
+          >
+        </form>
+        <nav aria-label="Géneros">
+          <ul class="filters-genres">
+            <li>
+              <a class="chip" href="catalog.html#content" aria-current="true"
+                >Todos</a
+              >
+            </li>
+            <li><a class="chip" href="catalog.html#action">Ação</a></li>
+            <li><a class="chip" href="catalog.html#adventure">Aventura</a></li>
+            <li><a class="chip" href="catalog.html#comedy">Comédia</a></li>
+            <li><a class="chip" href="catalog.html#horror">Terror</a></li>
+            <li>
+              <a class="chip" href="catalog.html#sci-fi">Ficção científica</a>
+            </li>
+            <li><a class="chip" href="catalog.html#drama">Drama</a></li>
+            <li><a class="chip" href="catalog.html#kids">Infantil</a></li>
+          </ul>
+        </nav>
+        <div class="results">
+          <p class="mono-tag">A mostrar 28 de 120 títulos</p>
+          <p class="muted-text">Ordenado por: mais recentes</p>
+        </div>
+      </section>
+
+      <div class="shelf-list">
+        <section
+          class="catalog-shelf"
+          id="action"
+          aria-labelledby="title-action"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-action">Ação</h2>
+            <a class="arrow-link-small" href="catalog.html#action"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-ink"
+                  href="movie.html"
+                  aria-label="Top Gun, M/12, Disponível"
+                  ><span class="spine-thumbnail-red"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-archivo">TOP GUN</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-mustard"
+                  href="movie.html"
+                  aria-label="Rocky IV, M/12, Alugada"
+                  ><span class="spine-thumbnail-night"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-anton">ROCKY IV</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-rented">Alugada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-red"
+                  href="movie.html"
+                  aria-label="Assalto ao Arranha-Céus, M/16, Disponível"
+                  ><span class="spine-thumbnail-ink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bowlby"
+                      >ASSALTO AO ARRANHA-CÉUS</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="RoboCop, M/16, Reservada"
+                  ><span class="spine-thumbnail-teal"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bungee">ROBOCOP</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="adventure"
+          aria-labelledby="title-adventure"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-adventure">Aventura</h2>
+            <a class="arrow-link-small" href="catalog.html#adventure"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-paper"
+                  href="movie.html"
+                  aria-label="Os Goonies, M/6, Novidade"
+                  ><span class="spine-thumbnail-pink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-archivo">OS GOONIES</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-new">Novidade</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-mustard"
+                  href="movie.html"
+                  aria-label="Regresso ao Futuro, M/12, Disponível"
+                  ><span class="spine-thumbnail-red"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-righteous"
+                      >Regresso ao Futuro</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-red"
+                  href="movie.html"
+                  aria-label="Indiana Jones, M/12, Alugada"
+                  ><span class="spine-thumbnail-mustard"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-limelight"
+                      >Indiana Jones</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-rented">Alugada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-pink"
+                  href="movie.html"
+                  aria-label="Labyrinth, M/6, Reservada"
+                  ><span class="spine-thumbnail-night"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-abril">Labyrinth</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="comedy"
+          aria-labelledby="title-comedy"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-comedy">Comédia</h2>
+            <a class="arrow-link-small" href="catalog.html#comedy"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="Gremlins, M/12, Reservada"
+                  ><span class="spine-thumbnail-mustard"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-righteous">Gremlins</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-teal"
+                  href="movie.html"
+                  aria-label="Os Caça-Fantasmas, M/12, Disponível"
+                  ><span class="spine-thumbnail-ink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bungee"
+                      >OS CAÇA-FANTASMAS</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-beige"
+                  href="movie.html"
+                  aria-label="Footloose, M/12, Disponível"
+                  ><span class="spine-thumbnail-teal"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-abril">Footloose</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-mustard"
+                  href="movie.html"
+                  aria-label="O Rei dos Gazeteiros, M/12, Novidade"
+                  ><span class="spine-thumbnail-pink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-staatliches"
+                      >O REI DOS GAZETEIROS</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-new">Novidade</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="horror"
+          aria-labelledby="title-horror"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-horror">Terror</h2>
+            <a class="arrow-link-small" href="catalog.html#horror"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-teal"
+                  href="movie.html"
+                  aria-label="The Thing, M/16, Disponível"
+                  ><span class="spine-thumbnail-ink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-archivo">THE THING</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-ink"
+                  href="movie.html"
+                  aria-label="Poltergeist, M/16, Alugada"
+                  ><span class="spine-thumbnail-pink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-limelight">Poltergeist</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-rented">Alugada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-red"
+                  href="movie.html"
+                  aria-label="The Shining, M/16, Disponível"
+                  ><span class="spine-thumbnail-paper"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-staatliches"
+                      >THE SHINING</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="Pesadelo em Elm Street, M/16, Reservada"
+                  ><span class="spine-thumbnail-red"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bowlby"
+                      >PESADELO EM ELM STREET</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="sci-fi"
+          aria-labelledby="title-sci-fi"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-sci-fi">Ficção científica</h2>
+            <a class="arrow-link-small" href="catalog.html#sci-fi"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="Blade Runner, M/16, Reservada"
+                  ><span class="spine-thumbnail-mustard"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-archivo">BLADE RUNNER</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-red"
+                  href="movie.html"
+                  aria-label="Aliens, M/16, Alugada"
+                  ><span class="spine-thumbnail-mustard"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-anton">ALIENS</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-rented">Alugada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-ink"
+                  href="movie.html"
+                  aria-label="The Terminator, M/16, Disponível"
+                  ><span class="spine-thumbnail-red"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bungee">THE TERMINATOR</span
+                    ><span class="spine-rating">M/16</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-teal"
+                  href="movie.html"
+                  aria-label="Tron, M/6, Disponível"
+                  ><span class="spine-thumbnail-night"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-righteous">Tron</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="drama"
+          aria-labelledby="title-drama"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-drama">Drama</h2>
+            <a class="arrow-link-small" href="catalog.html#drama"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-paper"
+                  href="movie.html"
+                  aria-label="O Clube, M/12, Disponível"
+                  ><span class="spine-thumbnail-night"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-abril">O Clube</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-mustard"
+                  href="movie.html"
+                  aria-label="Conta Comigo, M/12, Novidade"
+                  ><span class="spine-thumbnail-teal"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-staatliches"
+                      >CONTA COMIGO</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-new">Novidade</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="O Clube dos Poetas Mortos, M/12, Alugada"
+                  ><span class="spine-thumbnail-paper"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-limelight"
+                      >O Clube dos Poetas Mortos</span
+                    ><span class="spine-rating">M/12</span
+                    ><span class="badge-rented">Alugada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-red"
+                  href="movie.html"
+                  aria-label="Karate Kid, M/6, Disponível"
+                  ><span class="spine-thumbnail-ink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-anton">KARATE KID</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          class="catalog-shelf"
+          id="kids"
+          aria-labelledby="title-kids"
+        >
+          <div class="catalog-shelf-header">
+            <h2 class="genre-tag" id="title-kids">Infantil</h2>
+            <a class="arrow-link-small" href="catalog.html#kids"
+              >Ver toda a secção →</a
+            >
+          </div>
+          <div class="catalog-shelf-columns">
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-teal"
+                  href="movie.html"
+                  aria-label="E.T., M/6, Disponível"
+                  ><span class="spine-thumbnail-red"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-bowlby">E.T.</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-pink"
+                  href="movie.html"
+                  aria-label="A História Interminável, M/6, Novidade"
+                  ><span class="spine-thumbnail-teal"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-abril"
+                      >A História Interminável</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-new">Novidade</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+            <ul class="spine-stack" role="list">
+              <li>
+                <a
+                  class="spine-mustard"
+                  href="movie.html"
+                  aria-label="Willow, M/6, Reservada"
+                  ><span class="spine-thumbnail-night"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-limelight">Willow</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-reserved">Reservada</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+              <li>
+                <a
+                  class="spine-night"
+                  href="movie.html"
+                  aria-label="O Cristal Encantado, M/6, Disponível"
+                  ><span class="spine-thumbnail-pink"></span
+                  ><span class="spine-body"
+                    ><span class="spine-title-righteous"
+                      >O Cristal Encantado</span
+                    ><span class="spine-rating">M/6</span
+                    ><span class="badge-available">Disponível</span></span
+                  ><span class="spine-cutout" aria-hidden="true"></span
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <nav class="pagination" aria-label="Paginação">
+        <ul role="list">
+          <li><a href="catalog.html" aria-label="Página anterior">‹</a></li>
+          <li><a href="catalog.html" aria-current="page">1</a></li>
+          <li><a href="catalog.html">2</a></li>
+          <li><a href="catalog.html">3</a></li>
+          <li><span>…</span></li>
+          <li><a href="catalog.html">5</a></li>
+          <li><a href="catalog.html" aria-label="Página seguinte">›</a></li>
+        </ul>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img
+                class="logo-icon"
+                src="images/tape.svg"
+                alt=""
+              /><span class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="member-card.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="member-card.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

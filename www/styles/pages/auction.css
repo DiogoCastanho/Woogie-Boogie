@@ -1,0 +1,251 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — auction.css
+   Auction page only (auction.html), in page order.
+   ========================================================================== */
+
+/* ---------- Featured auction ---------- */
+.featured-auction {
+  background: var(--color-night);
+  border-radius: var(--radius-xl);
+  color: var(--color-paper);
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 48px;
+  padding: 56px;
+}
+
+.featured-auction-text {
+  display: grid;
+  gap: 14px;
+  align-content: center;
+}
+
+.featured-auction-price {
+  font-family: var(--font-display);
+  font-size: 64px;
+  color: var(--color-mustard);
+  line-height: 1;
+}
+
+.featured-auction-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.featured-auction-form .field-label {
+  opacity: 0.85;
+}
+
+.featured-auction-form .field-input {
+  width: 240px;
+  color: var(--color-ink);
+}
+
+.featured-auction-cover-pink {
+  background: var(--color-pink);
+  color: var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 360px;
+  padding: 24px;
+  border: var(--stroke);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.featured-auction-cover-pink .badge {
+  font-size: 12px;
+}
+
+/* ---------- Other active auctions ---------- */
+.auction-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.auction-grid .auction-card {
+  box-shadow: none;
+  height: 100%;
+}
+
+/* ---------- Auction card ---------- */
+.auction-card-cover-red {
+  display: grid;
+  place-items: center;
+  min-height: 126px;
+  margin-bottom: 6px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.auction-card-cover-mustard {
+  display: grid;
+  place-items: center;
+  min-height: 126px;
+  margin-bottom: 6px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+}
+
+.auction-card-cover-night {
+  display: grid;
+  place-items: center;
+  min-height: 126px;
+  margin-bottom: 6px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center;
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+/* ---------- Reset ---------- */
+ol[role="list"] {
+  list-style: none;
+  padding: 0;
+}
+
+/* ---------- How it works ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.step {
+  display: flex;
+  gap: 16px;
+  padding: 22px;
+  background: var(--color-paper-dark);
+  border-radius: 14px;
+}
+
+.step-number-pink {
+  background: var(--color-pink);
+  color: var(--color-ink);
+  flex: 0 0 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.step-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.step-number-mustard {
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  flex: 0 0 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.step-number-teal {
+  background: var(--color-teal);
+  color: var(--color-ink);
+  flex: 0 0 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: var(--stroke-thin);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .featured-auction {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-auction-cover-pink {
+    min-height: 220px;
+  }
+
+  .auction-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .featured-auction {
+    padding: 28px;
+  }
+
+  .featured-auction-price {
+    font-size: 44px;
+  }
+
+  .featured-auction-form {
+    width: 100%;
+  }
+
+  .featured-auction-form .field {
+    width: 100%;
+  }
+
+  .featured-auction-form .field-input {
+    width: 100%;
+  }
+
+  .auction-grid {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 12px;
+    grid-template-columns: 1fr;
+  }
+
+  .auction-grid > li {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+  }
+}

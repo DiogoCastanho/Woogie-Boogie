@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leilão — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Leilão de cassetes VHS raras e de colecionador para sócios."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/pages/auction.css" />
+    <script src="scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li>
+              <a class="nav-link" href="auction.html" aria-current="page"
+                >Leilão</a
+              >
+            </li>
+            <li>
+              <a class="nav-link" href="member-card.html">Cartão de sócio</a>
+            </li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <a class="nav-login" href="login.html"
+          >Login</a
+        >
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html" aria-current="page">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="member-card.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="login.html"
+          >Entrar com o nº de sócio</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <header class="page-header">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Leilão</li>
+          </ol>
+        </nav>
+        <div class="page-header-title">
+          <h1 class="title-h1">Leilão</h1>
+          <p class="marker">cassetes raras, relógio a contar</p>
+        </div>
+      </header>
+
+      <div class="container">
+        <nav aria-label="Filtrar leilões">
+          <ul class="chips" role="list">
+            <li>
+              <a class="chip" href="auction.html" aria-current="true">Ativos</a>
+            </li>
+            <li><a class="chip" href="auction.html#others">A terminar</a></li>
+            <li><a class="chip" href="auction.html#others">Raridades</a></li>
+            <li><a class="chip" href="login.html">Os meus lances</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section class="section" aria-labelledby="title-featured">
+        <div class="featured-auction">
+          <div class="featured-auction-text">
+            <p class="eyebrow-mustard">
+              Em destaque · Termina em
+              <time datetime="PT2H14M35S">02:14:35</time>
+            </p>
+            <h2 class="title-h1" id="title-featured">
+              Poltergeist (1982)
+            </h2>
+            <p>
+              Cassete original em estado de colecionador, com capa e etiquetas
+              intactas. Só existe esta cópia no clube.
+            </p>
+            <p class="mono-tag">Licitação atual</p>
+            <p class="featured-auction-price">45 €</p>
+            <form
+              class="featured-auction-form"
+              action="entrar.html"
+              method="get"
+            >
+              <div class="field">
+                <label class="field-label" for="bid-amount"
+                  >A tua licitação (mín. 46 €)</label
+                >
+                <input
+                  class="field-input"
+                  id="bid-amount"
+                  name="value"
+                  type="number"
+                  min="46"
+                  step="1"
+                  value="50"
+                  required
+                />
+              </div>
+              <button class="button-mustard" type="submit">
+                Licitar agora
+              </button>
+            </form>
+          </div>
+          <div class="featured-auction-cover-pink" aria-hidden="true">
+            <span>Edição rara</span>
+            <span class="badge">1 cópia</span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-no-top"
+        id="others"
+        aria-labelledby="title-others"
+      >
+        <h2 class="section-header-title" id="title-others">
+          Outros leilões ativos
+        </h2>
+        <ul class="auction-grid" role="list">
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-teal" aria-hidden="true">
+                1.ª Edição
+              </div>
+              <h3 class="auction-card-title">Tron (1982)</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">60 €</p>
+                </div>
+                <span class="muted-text">8 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 05:48:12</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-red" aria-hidden="true">
+                Terror
+              </div>
+              <h3 class="auction-card-title">The Thing (1982)</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">38 €</p>
+                </div>
+                <span class="muted-text">5 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 09:20:41</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-mustard" aria-hidden="true">
+                Edição limitada
+              </div>
+              <h3 class="auction-card-title">Regresso ao Futuro</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">52 €</p>
+                </div>
+                <span class="muted-text">11 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 1 dia</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-night" aria-hidden="true">
+                Rara
+              </div>
+              <h3 class="auction-card-title">Labyrinth (1986)</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">70 €</p>
+                </div>
+                <span class="muted-text">14 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 1 dia</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-pink" aria-hidden="true">
+                1.ª Edição
+              </div>
+              <h3 class="auction-card-title">Gremlins (1984)</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">41 €</p>
+                </div>
+                <span class="muted-text">6 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 2 dias</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+          <li>
+            <article class="auction-card">
+              <div class="auction-card-cover-teal" aria-hidden="true">
+                Colecionador
+              </div>
+              <h3 class="auction-card-title">Aliens (1986)</h3>
+              <div class="auction-card-values">
+                <div>
+                  <p class="mono-tag">Licitação atual</p>
+                  <p class="auction-card-price">55 €</p>
+                </div>
+                <span class="muted-text">9 licitações</span>
+              </div>
+              <p class="auction-card-ends">Termina em 3 dias</p>
+              <a class="button-small-wide" href="login.html"
+                >Licitar</a
+              >
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section
+        class="section-no-top"
+        aria-labelledby="title-how"
+      >
+        <h2 class="section-header-title" id="title-how">
+          Como funciona
+        </h2>
+        <ol class="steps" role="list">
+          <li class="step">
+            <span class="step-number-pink">1</span>
+            <div>
+              <h3 class="step-title">Identifica-te</h3>
+              <p class="muted-text">
+                Usa o teu número de sócio. Ainda não tens? Pede o cartão em 1
+                minuto.
+              </p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number-mustard">2</span>
+            <div>
+              <h3 class="step-title">Licita</h3>
+              <p class="muted-text">
+                Cada licitação tem de superar a anterior. O relógio no cartão
+                manda.
+              </p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number-teal">3</span>
+            <div>
+              <h3 class="step-title">Levanta ao balcão</h3>
+              <p class="muted-text">
+                Se ganhares, a cassete fica reservada para ti durante 7 dias.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img
+                class="logo-icon"
+                src="images/tape.svg"
+                alt=""
+              /><span class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="member-card.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="member-card.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

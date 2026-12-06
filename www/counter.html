@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O teu balcão — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Confirma a tua ficha de aluguer antes de levantar as cassetes ao balcão."
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="styles/pages/counter.css" />
+    <script src="scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li>
+              <a class="nav-link" href="catalog.html" aria-current="page"
+                >Catálogo</a
+              >
+            </li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li>
+              <a class="nav-link" href="member-card.html">Cartão de sócio</a>
+            </li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <a class="nav-login" href="login.html"
+          >Login</a
+        >
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html" aria-current="page"
+              >Catálogo<span>02</span></a
+            >
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="member-card.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="login.html"
+          >Entrar com o nº de sócio</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <header class="page-header">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">Balcão</li>
+          </ol>
+        </nav>
+        <div class="page-header-title">
+          <h1 class="title-h1">O teu balcão</h1>
+          <p class="marker">confirma a tua ficha de aluguer</p>
+        </div>
+      </header>
+
+      <div class="counter-grid">
+        <section aria-labelledby="title-slip-items">
+          <h2 class="title-h3" id="title-slip-items">
+            Na tua ficha (3)
+          </h2>
+          <ul class="slip-list" role="list">
+            <li class="slip-item">
+              <span class="slip-item-poster-night" aria-hidden="true"
+                >VHS</span
+              >
+              <div class="slip-item-info">
+                <h3 class="slip-item-title">Blade Runner</h3>
+                <p class="mono-tag">Ficção · M/16</p>
+                <p class="slip-item-price">
+                  <span class="badge-reserved">Reservada</span>
+                  <span>3 dias · 2,50 €</span>
+                </p>
+              </div>
+              <button class="slip-item-remove" type="button">Remover</button>
+            </li>
+            <li class="slip-item">
+              <span class="slip-item-poster-teal" aria-hidden="true"
+                >VHS</span
+              >
+              <div class="slip-item-info">
+                <h3 class="slip-item-title">Os Caça-Fantasmas</h3>
+                <p class="mono-tag">Comédia · M/12</p>
+                <p class="slip-item-price">
+                  <span class="badge-available">Disponível</span>
+                  <span>3 dias · 2,50 €</span>
+                </p>
+              </div>
+              <button class="slip-item-remove" type="button">Remover</button>
+            </li>
+            <li class="slip-item">
+              <span class="slip-item-poster-mustard" aria-hidden="true"
+                >VHS</span
+              >
+              <div class="slip-item-info">
+                <h3 class="slip-item-title">Leitor de vídeo VHS</h3>
+                <p class="mono-tag">Fim de semana · sex a seg</p>
+                <p class="slip-item-price">
+                  <span class="badge-available">Disponível</span>
+                  <span>3 dias · 12,00 €</span>
+                </p>
+              </div>
+              <button class="slip-item-remove" type="button">Remover</button>
+            </li>
+          </ul>
+        </section>
+
+        <aside class="booking-summary" aria-labelledby="title-summary">
+          <h2 class="eyebrow" id="title-summary">Resumo da reserva</h2>
+          <form class="form" action="reserva-confirmada.html" method="get">
+            <div class="field">
+              <label class="field-label" for="counter-member"
+                >Nº de sócio</label
+              >
+              <input
+                class="field-input"
+                id="counter-member"
+                name="member"
+                value="0042"
+                inputmode="numeric"
+                pattern="[0-9]{4}"
+                maxlength="4"
+                required
+              />
+            </div>
+            <p><span class="badge-available">Sócio verificado</span></p>
+            <div class="field">
+              <label class="field-label" for="pickup">Levantamento</label>
+              <span class="select"
+                ><select class="field-input" id="pickup" name="pickup">
+                  <option>Sexta, 16/10 · até 20h</option>
+                  <option>Sábado, 17/10 · até 20h</option>
+                  <option>Domingo, 18/10 · até 18h</option></select
+                ><i class="select-icon icon-chevron-down" aria-hidden="true"></i
+              ></span>
+            </div>
+            <dl class="data-list-row">
+              <div>
+                <dt>Devolução prevista</dt>
+                <dd>Segunda, 19/10</dd>
+              </div>
+            </dl>
+            <dl class="data-list-totals">
+              <div>
+                <dt>Cassetes (2)</dt>
+                <dd>5,00 €</dd>
+              </div>
+              <div>
+                <dt>Leitor de vídeo</dt>
+                <dd>12,00 €</dd>
+              </div>
+              <div class="data-list-total">
+                <dt>Total</dt>
+                <dd>17,00 €</dd>
+              </div>
+            </dl>
+            <button class="button-wide" type="submit">
+              Confirmar reserva
+            </button>
+          </form>
+          <p class="muted-text">Pagas ao levantar no balcão.</p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img
+                class="logo-icon"
+                src="images/tape.svg"
+                alt=""
+              /><span class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="member-card.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="member-card.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

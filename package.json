@@ -1,0 +1,15 @@
+{
+  "name": "woogie-boogie-video-club",
+  "version": "1.0.0",
+  "description": "Woogie Boogie Video Club — an 80s video store brought to the web (Blockbuster Project, Web Programming 2026/2027). Phase 1: static part.",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Diogo Castanho (no. XXXXX), Afonso Costa (no. XXXXX)",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide-static": "1.77.0"
+  }
+}

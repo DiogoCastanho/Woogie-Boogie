@@ -1,0 +1,783 @@
+/* ==========================================================================
+   Woogie Boogie Video Club — catalog.css
+   Catalog page only (catalog.html), in page order.
+   ========================================================================== */
+
+/* ---------- Filters ---------- */
+.filters {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+}
+
+/* ---------- Field ---------- */
+.filters-search {
+  display: grid;
+  gap: 8px;
+}
+
+/* ---------- Filters ---------- */
+.filters-available {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  min-height: 50px;
+  font-weight: 700;
+}
+
+/* ---------- Checkbox (with Lucide check icon) ---------- */
+.filters-available input {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: var(--stroke-thin);
+  border-radius: 4px;
+  background: var(--color-white);
+  cursor: pointer;
+}
+
+.filters-available input:checked {
+  background: var(--color-teal);
+}
+
+.filters-available input:checked + .checkbox-icon {
+  visibility: visible;
+}
+
+/* ---------- Filters ---------- */
+.filters-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* ---------- Results bar ---------- */
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block: 28px 20px;
+}
+
+/* ---------- Genre shelves ---------- */
+.shelf-list {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: grid;
+  gap: 28px;
+}
+
+/* ---------- Shelf: band with a blue plank underneath ---------- */
+.catalog-shelf::after {
+  content: "";
+  display: block;
+  height: 18px;
+  margin-inline: -24px;
+  background: var(--color-night);
+}
+
+/* ---------- Genre shelves ---------- */
+.catalog-shelf {
+  position: relative;
+  background: var(--color-paper-dark);
+  border-radius: var(--radius-xl);
+  padding: 28px 24px 0;
+  overflow: hidden;
+  padding-top: 24px;
+}
+
+.catalog-shelf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.genre-tag {
+  padding: 4px 12px;
+  background: var(--color-mustard);
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* ---------- Text links ---------- */
+.arrow-link-small {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-night);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.arrow-link-small:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Genre shelves ---------- */
+.catalog-shelf-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: end;
+}
+
+.catalog-shelf-columns .spine-stack {
+  padding-right: 10px;
+}
+
+/* ---------- Stack of VHS spines ---------- */
+.spine-stack {
+  display: grid;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.spine-stack li {
+  min-width: 0;
+}
+
+.spine-stack li:nth-child(4n + 1) {
+  margin-left: 8px;
+}
+
+/* ---------- VHS spine ---------- */
+.spine-ink {
+  background: var(--color-ink);
+  color: var(--color-white);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-ink:hover {
+  transform: translateX(10px);
+}
+
+.spine-thumbnail-red {
+  background: var(--color-red);
+  color: var(--color-white);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 16px;
+}
+
+.spine-title-archivo {
+  font-family: "Archivo Black", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-rating {
+  padding: 4px 6px;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+}
+
+.spine-ink .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-cutout {
+  flex: 0 0 30px;
+  align-self: center;
+  height: 36px;
+  margin-right: -14px;
+  border-radius: 50%;
+  background: rgba(29, 26, 43, 0.35);
+}
+
+/* ---------- Stack of VHS spines ---------- */
+.spine-stack li:nth-child(4n + 2) {
+  margin-left: -2px;
+}
+
+/* ---------- VHS spine ---------- */
+.spine-mustard {
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-mustard:hover {
+  transform: translateX(10px);
+}
+
+.spine-thumbnail-night {
+  background: var(--color-night);
+  color: var(--color-white);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-title-anton {
+  font-family: "Anton", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-mustard .badge-rented {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-red {
+  background: var(--color-red);
+  color: var(--color-white);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-red:hover {
+  transform: translateX(10px);
+}
+
+.spine-thumbnail-ink {
+  background: var(--color-ink);
+  color: var(--color-white);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-title-bowlby {
+  font-family: "Bowlby One", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-red .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-night {
+  background: var(--color-night);
+  color: var(--color-white);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-night:hover {
+  transform: translateX(10px);
+}
+
+.spine-thumbnail-teal {
+  background: var(--color-teal);
+  color: var(--color-ink);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-title-bungee {
+  font-family: "Bungee", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-night .badge-reserved {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-paper {
+  background: var(--color-white);
+  color: var(--color-red);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-paper:hover {
+  transform: translateX(10px);
+}
+
+.spine-thumbnail-pink {
+  background: var(--color-pink);
+  color: var(--color-ink);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-paper .badge-new {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-title-righteous {
+  font-family: "Righteous", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-mustard .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-thumbnail-mustard {
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-title-limelight {
+  font-family: "Limelight", serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-red .badge-rented {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-pink {
+  background: var(--color-pink);
+  color: var(--color-ink);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-pink:hover {
+  transform: translateX(10px);
+}
+
+.spine-title-abril {
+  font-family: "Abril Fatface", serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-pink .badge-reserved {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-teal {
+  background: var(--color-teal);
+  color: var(--color-ink);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-teal:hover {
+  transform: translateX(10px);
+}
+
+.spine-teal .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-beige {
+  background: var(--color-paper-dark);
+  color: var(--color-ink);
+  display: flex;
+  align-items: stretch;
+  width: calc(100% - 8px);
+  height: 54px;
+  text-decoration: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 253, 247, 0.28),
+    inset 0 -4px 0 rgba(29, 26, 43, 0.22);
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.spine-beige:hover {
+  transform: translateX(10px);
+}
+
+.spine-beige .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-title-staatliches {
+  font-family: "Staatliches", sans-serif;
+  flex: 1;
+  min-width: 0;
+  font-size: 24px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spine-mustard .badge-new {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-ink .badge-rented {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-thumbnail-paper {
+  background: var(--color-white);
+  color: var(--color-red);
+  flex: 0 0 72px;
+  border-right: 2px solid var(--color-ink);
+}
+
+.spine-paper .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-night .badge-rented {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-pink .badge-new {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-mustard .badge-reserved {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+.spine-night .badge-available {
+  font-size: 9px;
+  padding: 5px 8px;
+}
+
+/* ---------- Pagination ---------- */
+.pagination {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  margin-block: 32px 64px;
+}
+
+.pagination ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pagination a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 38px;
+  height: 38px;
+  padding-inline: 10px;
+  border: var(--stroke-thin);
+  border-radius: 8px;
+  background: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pagination a:hover {
+  background: var(--color-paper-dark);
+}
+
+.pagination a[aria-current="page"] {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.pagination span {
+  display: inline-grid;
+  place-items: center;
+  min-width: 38px;
+  height: 38px;
+  padding-inline: 10px;
+  border: var(--stroke-thin);
+  border-radius: 8px;
+  background: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ---------- Stack of VHS spines ---------- */
+.spine-stack li:nth-child(4n + 3) {
+  margin-left: 4px;
+}
+
+.spine-stack li:nth-child(4n + 4) {
+  margin-left: -4px;
+}
+
+/* ==========================================================================
+   Responsive (widest breakpoint first)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filters-search {
+    grid-column: 1 / -1;
+  }
+
+  .catalog-shelf-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .spine-thumbnail-red {
+    flex-basis: 40px;
+  }
+
+  .spine-title-archivo {
+    font-size: 18px;
+  }
+
+  .spine-ink .badge-available {
+    display: none;
+  }
+
+  .spine-thumbnail-night {
+    flex-basis: 40px;
+  }
+
+  .spine-title-anton {
+    font-size: 18px;
+  }
+
+  .spine-mustard .badge-rented {
+    display: none;
+  }
+
+  .spine-thumbnail-ink {
+    flex-basis: 40px;
+  }
+
+  .spine-title-bowlby {
+    font-size: 18px;
+  }
+
+  .spine-red .badge-available {
+    display: none;
+  }
+
+  .spine-thumbnail-teal {
+    flex-basis: 40px;
+  }
+
+  .spine-title-bungee {
+    font-size: 18px;
+  }
+
+  .spine-night .badge-reserved {
+    display: none;
+  }
+
+  .spine-thumbnail-pink {
+    flex-basis: 40px;
+  }
+
+  .spine-paper .badge-new {
+    display: none;
+  }
+
+  .spine-title-righteous {
+    font-size: 18px;
+  }
+
+  .spine-mustard .badge-available {
+    display: none;
+  }
+
+  .spine-thumbnail-mustard {
+    flex-basis: 40px;
+  }
+
+  .spine-title-limelight {
+    font-size: 18px;
+  }
+
+  .spine-red .badge-rented {
+    display: none;
+  }
+
+  .spine-title-abril {
+    font-size: 18px;
+  }
+
+  .spine-pink .badge-reserved {
+    display: none;
+  }
+
+  .spine-teal .badge-available {
+    display: none;
+  }
+
+  .spine-beige .badge-available {
+    display: none;
+  }
+
+  .spine-title-staatliches {
+    font-size: 18px;
+  }
+
+  .spine-mustard .badge-new {
+    display: none;
+  }
+
+  .spine-ink .badge-rented {
+    display: none;
+  }
+
+  .spine-thumbnail-paper {
+    flex-basis: 40px;
+  }
+
+  .spine-paper .badge-available {
+    display: none;
+  }
+
+  .spine-night .badge-rented {
+    display: none;
+  }
+
+  .spine-pink .badge-new {
+    display: none;
+  }
+
+  .spine-mustard .badge-reserved {
+    display: none;
+  }
+
+  .spine-night .badge-available {
+    display: none;
+  }
+}
