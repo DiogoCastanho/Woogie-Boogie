@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leilões · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Leilões."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li>
+              <a class="sidebar-link" href="auctions.html" aria-current="page"
+                >Leilões</a
+              >
+            </li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="auctions.html"
+                    aria-current="page"
+                    >Leilões</a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Leilões</h1>
+            <p class="topbar-subtitle">Cassetes raras em leilão</p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li>
+                <a class="chip" href="#" aria-current="true">Ativos (3)</a>
+              </li>
+              <li><a class="chip" href="#">Agendados</a></li>
+              <li><a class="chip" href="#">Terminados</a></li>
+              <li><a class="chip" href="#">Todos</a></li>
+            </ul>
+            <button
+              class="button-small"
+              type="button"
+              popovertarget="add-auction"
+            >
+              + Criar leilão
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Leilões
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Cassete</th>
+                  <th scope="col">Etiqueta</th>
+                  <th scope="col">Lance atual</th>
+                  <th scope="col">Lances</th>
+                  <th scope="col">Termina</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Cassete">Poltergeist (1982)</td>
+                  <td data-label="Etiqueta">Edição rara</td>
+                  <td data-label="Lance atual">45 €</td>
+                  <td data-label="Lances">3</td>
+                  <td data-label="Termina">02:14:35</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Cassete">Tron (1982)</td>
+                  <td data-label="Etiqueta">1.ª edição</td>
+                  <td data-label="Lance atual">60 €</td>
+                  <td data-label="Lances">8</td>
+                  <td data-label="Termina">05:48:12</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Cassete">E.T. (1982)</td>
+                  <td data-label="Etiqueta">1.ª edição</td>
+                  <td data-label="Lance atual">55 €</td>
+                  <td data-label="Lances">2</td>
+                  <td data-label="Termina">Terminado</td>
+                  <td data-label="Estado">
+                    <span class="badge">Levantado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Fatura</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Cassete">Labyrinth (1986)</td>
+                  <td data-label="Etiqueta">Rara</td>
+                  <td data-label="Lance atual">—</td>
+                  <td data-label="Lances">0</td>
+                  <td data-label="Termina">em 3 dias</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Agendado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal"
+            id="add-auction"
+            popover
+            role="dialog"
+            aria-labelledby="title-add-auction"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-add-auction">Criar leilão</h2>
+                <p class="modal-subtitle">
+                  Escolhe uma cassete do stock. Enquanto o leilão estiver ativo,
+                  deixa de estar disponível para aluguer.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="add-auction"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Cassete e apresentação</p>
+              <div class="field">
+                <label class="field-label" for="auction-tape">Cassete</label>
+                <span class="select"
+                  ><select
+                    class="field-input"
+                    id="auction-tape"
+                    name="auction-tape"
+                  >
+                    <option>
+                      WB-VHS-0412 · Gremlins (1984) · em bom estado
+                    </option>
+                    <option>WB-VHS-0001 · Blade Runner (1982)</option>
+                    <option>WB-VHS-0007 · Poltergeist (1982)</option>
+                    <option>WB-VHS-0019 · Gremlins (1984)</option></select
+                  ><i
+                    class="select-icon icon-chevron-down"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+              </div>
+              <div class="field">
+                <label class="field-label" for="auction-label">Etiqueta</label>
+                <input
+                  class="field-input"
+                  id="auction-label"
+                  name="auction-label"
+                  type="text"
+                  placeholder="Ex.: Edição de coleção"
+                />
+              </div>
+              <div class="field">
+                <label class="field-label" for="auction-description"
+                  >Descrição</label
+                >
+                <textarea
+                  class="field-input"
+                  id="auction-description"
+                  name="auction-description"
+                  rows="3"
+                  placeholder="Ex.: VHS original de 1984 com capa em cartão. Fita testada."
+                ></textarea>
+              </div>
+              <p class="modal-section">Valores e datas</p>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="auction-price"
+                    >Preço base</label
+                  >
+                  <input
+                    class="field-input"
+                    id="auction-price"
+                    name="auction-price"
+                    type="number"
+                    placeholder="20,00 €"
+                    min="0"
+                    step="0.01"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="auction-increment"
+                    >Incremento mínimo</label
+                  >
+                  <input
+                    class="field-input"
+                    id="auction-increment"
+                    name="auction-increment"
+                    type="number"
+                    placeholder="2,00 €"
+                    min="0.5"
+                    step="0.5"
+                  />
+                </div>
+              </div>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="auction-start">Início</label>
+                  <input
+                    class="field-input"
+                    id="auction-start"
+                    name="auction-start"
+                    type="datetime-local"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="auction-end">Fim</label>
+                  <input
+                    class="field-input"
+                    id="auction-end"
+                    name="auction-end"
+                    type="datetime-local"
+                  />
+                </div>
+              </div>
+              <label class="checkbox"
+                ><input
+                  type="checkbox"
+                  id="auction-featured"
+                  name="auction-featured"
+                  checked
+                /><i class="checkbox-icon icon-check" aria-hidden="true"></i
+                >Mostrar em destaque na página do leilão</label
+              >
+              <div class="modal-actions">
+                <button class="button" type="submit">Criar leilão</button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="add-auction"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

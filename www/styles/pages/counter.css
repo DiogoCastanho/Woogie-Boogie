@@ -1,68 +1,82 @@
-/* ==========================================================================
-   Woogie Boogie Video Club — counter.css
-   Counter page only (counter.html), in page order.
-   ========================================================================== */
+/* Counter and payment pages */
 
-/* ---------- Layout: slip items · booking summary ---------- */
-.counter-grid {
+/* ---------- Page width ---------- */
+.counter-page {
   width: 100%;
   max-width: calc(var(--max-width) + 2 * var(--gutter));
   margin-inline: auto;
-  padding-inline: var(--gutter);
+  padding: 0 var(--gutter) 72px;
+}
+
+.counter-grid {
   display: grid;
-  grid-template-columns: 1fr 420px;
-  gap: 40px;
+  grid-template-columns: 1fr 400px;
+  gap: 32px;
   align-items: start;
-  padding-bottom: 72px;
 }
 
 .counter-grid h2 {
-  margin-bottom: 20px;
+  margin: 0 0 18px;
 }
 
-/* ---------- Items on the rental slip ---------- */
+/* ---------- Items on the slip ---------- */
 .slip-list {
   display: grid;
-  gap: 18px;
-  list-style: none;
-  padding: 0;
+  gap: 16px;
+  margin: 0;
 }
 
 .slip-item {
+  display: grid;
+  grid-template-columns: 72px 1fr auto auto auto;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
   background: var(--color-white);
   border: var(--stroke);
-  border-radius: 14px;
-  box-shadow: none;
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 16px 20px 16px 16px;
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
 }
 
 .slip-item-poster-night {
-  background: var(--color-night);
-  color: var(--color-white);
-  flex: 0 0 90px;
-  height: 120px;
-  display: grid;
-  place-items: center;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border: var(--stroke-thin);
   border-radius: var(--radius-s);
+  background: var(--color-night);
+  color: var(--color-white);
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 11px;
+}
+
+.slip-item-poster-teal {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-teal);
+  font-family: var(--font-display);
+  font-size: 11px;
 }
 
 .slip-item-info {
-  flex: 1;
   display: grid;
   gap: 6px;
 }
 
+.slip-item-info p {
+  margin: 0;
+}
+
 .slip-item-title {
+  margin: 0;
   font-family: var(--font-display);
   font-weight: 400;
   font-size: 22px;
-  line-height: 1.15;
 }
 
 .slip-item-price {
@@ -70,141 +84,129 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  font-weight: 700;
-  font-size: 15px;
+  font-size: 14px;
+}
+
+.slip-item-subtotal {
+  margin: 0;
+  display: grid;
+  text-align: right;
+  font-size: 13px;
+}
+
+.slip-item-subtotal strong {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
 }
 
 .slip-item-remove {
-  align-self: center;
-  padding: 8px;
-  background: none;
+  padding: 0;
   border: 0;
-  cursor: pointer;
+  background: none;
   color: var(--color-red);
   font-weight: 700;
   font-size: 14px;
-}
-
-.slip-item-remove:hover {
   text-decoration: underline;
+  cursor: pointer;
 }
 
-.slip-item-poster-teal {
-  background: var(--color-teal);
-  color: var(--color-ink);
-  flex: 0 0 90px;
-  height: 120px;
+/* ---------- Payment ---------- */
+.payment-steps {
   display: grid;
-  place-items: center;
-  border: var(--stroke-thin);
-  border-radius: var(--radius-s);
-  font-family: var(--font-display);
-  font-size: 14px;
+  gap: 24px;
 }
 
-.slip-item-poster-mustard {
-  background: var(--color-mustard);
-  color: var(--color-ink);
-  flex: 0 0 90px;
-  height: 120px;
+.payment-steps fieldset {
+  margin: 0;
+  min-width: 0;
+}
+
+.payment-steps legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+}
+
+.payment-options {
   display: grid;
-  place-items: center;
-  border: var(--stroke-thin);
-  border-radius: var(--radius-s);
-  font-family: var(--font-display);
-  font-size: 14px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
 }
 
-/* ---------- Booking summary ---------- */
-.booking-summary {
+.payment-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-m);
   background: var(--color-white);
+  cursor: pointer;
+}
+
+.payment-option:has(input:checked) {
+  background: var(--color-mustard);
   border: var(--stroke);
-  border-radius: var(--radius-l);
-  box-shadow: var(--shadow);
-  display: grid;
-  gap: 18px;
-  padding: 28px;
 }
 
-/* ---------- Data list (label / value pairs) ---------- */
-.data-list-row {
-  display: grid;
-  gap: 10px;
-  font-size: 15px;
-  padding-bottom: 14px;
-  border-bottom: var(--stroke-thin);
+.payment-option input {
+  margin: 4px 0 0;
+  accent-color: var(--color-ink);
 }
 
-.data-list-row > div {
-  display: flex;
-  justify-content: space-between;
+.payment-option-text {
+  display: grid;
+  gap: 4px;
+  font-weight: 700;
+}
+
+.payment-option-text span {
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
 
-.data-list-row dd {
+.back-link {
+  justify-self: center;
   font-weight: 700;
-  text-align: right;
+  font-size: 14px;
 }
 
-.data-list-totals {
-  display: grid;
-  gap: 10px;
-  font-size: 15px;
-}
-
-.data-list-totals > div {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.data-list-totals dd {
-  font-weight: 700;
-  text-align: right;
-}
-
-.data-list-total {
-  align-items: baseline;
-  margin-top: 6px;
-}
-
-.data-list-total dt {
-  font-weight: 700;
-  font-size: 18px;
-}
-
-.data-list-total dd {
-  font-family: var(--font-display);
-  font-size: 36px;
-  color: var(--color-night);
-}
-
-/* ==========================================================================
-   Responsive (widest breakpoint first)
-   ========================================================================== */
-@media (max-width: 960px) {
+/* ========== Responsive ========== */
+@media (max-width: 1024px) {
   .counter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-options {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 640px) {
   .slip-item {
-    flex-wrap: wrap;
+    grid-template-columns: 64px 1fr;
   }
 
   .slip-item-poster-night {
-    flex-basis: 70px;
-    height: 96px;
+    grid-row: span 2;
   }
 
   .slip-item-poster-teal {
-    flex-basis: 70px;
-    height: 96px;
+    grid-row: span 2;
   }
 
-  .slip-item-poster-mustard {
-    flex-basis: 70px;
-    height: 96px;
+  .slip-item-subtotal {
+    text-align: left;
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
   }
 }

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sócios · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Sócios."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li>
+              <a class="sidebar-link" href="members.html" aria-current="page"
+                >Sócios</a
+              >
+            </li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="members.html"
+                    aria-current="page"
+                    >Sócios</a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Sócios</h1>
+            <p class="topbar-subtitle">Contas de sócios e estado do cartão</p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <ul class="stats" role="list">
+            <li class="stat-white">
+              <p class="stat-label">Sócios</p>
+              <p class="stat-value">214</p>
+              <p class="stat-note">no total</p>
+            </li>
+            <li class="stat-teal">
+              <p class="stat-label">Ativos</p>
+              <p class="stat-value">198</p>
+              <p class="stat-note">com cartão válido</p>
+            </li>
+            <li class="stat-mustard">
+              <p class="stat-label">Por verificar</p>
+              <p class="stat-value">9</p>
+              <p class="stat-note">email por confirmar</p>
+            </li>
+            <li class="stat-pink">
+              <p class="stat-label">Suspensos</p>
+              <p class="stat-value">7</p>
+              <p class="stat-note">por atrasos</p>
+            </li>
+          </ul>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Sócios
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Nº</th>
+                  <th scope="col">Nome</th>
+                  <th scope="col">Email</th>
+                  <th scope="col">Desde</th>
+                  <th scope="col">Alugueres</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Nº">0042</td>
+                  <td data-label="Nome">Afonso Diogo</td>
+                  <td data-label="Email">afonso.diogo@email.pt</td>
+                  <td data-label="Desde">02/10/2026</td>
+                  <td data-label="Alugueres">9</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº">0057</td>
+                  <td data-label="Nome">Rita Alves</td>
+                  <td data-label="Email">rita.alves@email.pt</td>
+                  <td data-label="Desde">05/10/2026</td>
+                  <td data-label="Alugueres">4</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº">—</td>
+                  <td data-label="Nome">João Pereira</td>
+                  <td data-label="Email">joao.p@email.pt</td>
+                  <td data-label="Desde">06/12/2026</td>
+                  <td data-label="Alugueres">0</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Por verificar</span>
+                  </td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Reenviar
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº">0031</td>
+                  <td data-label="Nome">Ana Lopes</td>
+                  <td data-label="Email">ana.lopes@email.pt</td>
+                  <td data-label="Desde">14/09/2026</td>
+                  <td data-label="Alugueres">12</td>
+                  <td data-label="Estado">
+                    <span class="badge-rented">Suspenso</span>
+                  </td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Reativar
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

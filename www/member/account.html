@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dados da conta · O meu perfil — Woogie Boogie Video Club</title>
+    <meta name="description" content="Área do sócio: dados da conta." />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/pages/profile.css" />
+    <script src="../scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <!-- Account menu -->
+        <details class="account-menu">
+          <summary class="account-menu-button">
+            <span class="avatar" aria-hidden="true">AD</span>
+            <span class="account-menu-name"
+              >Afonso Diogo<span class="account-menu-number"
+                >Sócio nº 0042</span
+              ></span
+            >
+            <span class="sr-only">Abrir o menu da conta</span>
+          </summary>
+          <div class="account-menu-panel">
+            <p class="account-menu-email">afonso.diogo@email.pt</p>
+            <ul class="account-menu-list">
+              <li><a href="profile.html">O meu perfil</a></li>
+              <li><a href="bookings.html">As minhas reservas</a></li>
+              <li><a href="invoices.html">Faturas</a></li>
+              <li><a href="bids.html">Os meus lances</a></li>
+              <li><a href="account.html">Dados da conta</a></li>
+            </ul>
+            <a class="account-menu-logout" href="../index.html"
+              >Terminar sessão</a
+            >
+          </div>
+        </details>
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="profile.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="profile.html"
+          >O meu perfil (Afonso · 0042)</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <div class="profile">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="profile.html">O meu perfil</a></li>
+            <li aria-current="page">Dados da conta</li>
+          </ol>
+        </nav>
+        <div class="profile-grid">
+          <aside class="profile-sidebar" aria-label="A minha conta">
+            <div class="profile-user">
+              <span class="avatar-large" aria-hidden="true">AD</span>
+              <p class="profile-user-name">
+                Afonso Diogo<span>Sócio nº 0042 · válido até 12/27</span>
+              </p>
+            </div>
+            <ul class="profile-links">
+              <li><a class="profile-link" href="profile.html">Resumo</a></li>
+              <li>
+                <a class="profile-link" href="bookings.html"
+                  >As minhas reservas</a
+                >
+              </li>
+              <li><a class="profile-link" href="invoices.html">Faturas</a></li>
+              <li>
+                <a class="profile-link" href="bids.html">Os meus lances</a>
+              </li>
+              <li>
+                <a class="profile-link" href="account.html" aria-current="page"
+                  >Dados da conta</a
+                >
+              </li>
+            </ul>
+
+            <details class="profile-menu-mobile">
+              <summary>☰ Menu da conta <span>Dados da conta</span></summary>
+              <ul class="profile-links-mobile">
+                <li><a class="profile-link" href="profile.html">Resumo</a></li>
+                <li>
+                  <a class="profile-link" href="bookings.html"
+                    >As minhas reservas</a
+                  >
+                </li>
+                <li>
+                  <a class="profile-link" href="invoices.html">Faturas</a>
+                </li>
+                <li>
+                  <a class="profile-link" href="bids.html">Os meus lances</a>
+                </li>
+                <li>
+                  <a
+                    class="profile-link"
+                    href="account.html"
+                    aria-current="page"
+                    >Dados da conta</a
+                  >
+                </li>
+              </ul>
+            </details>
+            <a class="profile-logout" href="../index.html">Terminar sessão</a>
+          </aside>
+
+          <section class="profile-content" aria-labelledby="title-profile">
+            <div class="profile-heading">
+              <h1 class="title-h2" id="title-profile">Dados da conta</h1>
+            </div>
+            <form class="card" action="#" onsubmit="return false;" method="post">
+              <h2 class="card-title">Dados pessoais</h2>
+              <div class="profile-user">
+                <span class="avatar-large" aria-hidden="true">AD</span>
+                <p class="small-note">
+                  As iniciais do teu nome aparecem no cartão e no menu.
+                </p>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="first-name"
+                    >Primeiro nome</label
+                  >
+                  <input
+                    class="field-input"
+                    id="first-name"
+                    name="first-name"
+                    value="Afonso"
+                    autocomplete="given-name"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="last-name">Último nome</label>
+                  <input
+                    class="field-input"
+                    id="last-name"
+                    name="last-name"
+                    value="Diogo"
+                    autocomplete="family-name"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="email"
+                  >Email <span class="badge-available">Verificado</span></label
+                >
+                <input
+                  class="field-input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  value="afonso.diogo@email.pt"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label class="field-label" for="phone">Telemóvel</label>
+                <input
+                  class="field-input"
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  value="912 345 678"
+                  autocomplete="tel"
+                />
+              </div>
+              <button class="button" type="button">Guardar alterações</button>
+            </form>
+
+            <form class="card" action="#" onsubmit="return false;" method="post">
+              <h2 class="card-title">Palavra-passe</h2>
+              <div class="field">
+                <label class="field-label" for="current-password"
+                  >Palavra-passe atual</label
+                >
+                <input
+                  class="field-input"
+                  id="current-password"
+                  name="current-password"
+                  type="password"
+                  autocomplete="current-password"
+                  required
+                />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="new-password"
+                    >Nova palavra-passe</label
+                  >
+                  <input
+                    class="field-input"
+                    id="new-password"
+                    name="new-password"
+                    type="password"
+                    minlength="6"
+                    placeholder="mín. 6 caracteres"
+                    autocomplete="new-password"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="confirm-password"
+                    >Confirmar</label
+                  >
+                  <input
+                    class="field-input"
+                    id="confirm-password"
+                    name="confirm-password"
+                    type="password"
+                    minlength="6"
+                    autocomplete="new-password"
+                    required
+                  />
+                </div>
+              </div>
+              <button class="button-white" type="button">
+                Mudar palavra-passe
+              </button>
+            </form>
+
+            <section class="danger-zone" aria-labelledby="title-danger">
+              <h2 class="card-title" id="title-danger">Zona de perigo</h2>
+              <p><strong>Cancelar o cartão de sócio</strong></p>
+              <p class="small-note">
+                Só é possível sem reservas ativas nem faturas por pagar.
+              </p>
+              <button class="button-white" type="button">
+                Cancelar cartão
+              </button>
+            </section>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+                class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="profile.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="team.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

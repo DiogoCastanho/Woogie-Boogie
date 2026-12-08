@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resumo · O meu perfil — Woogie Boogie Video Club</title>
+    <meta name="description" content="Área do sócio: resumo." />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/pages/profile.css" />
+    <script src="../scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <!-- Account menu -->
+        <details class="account-menu">
+          <summary class="account-menu-button">
+            <span class="avatar" aria-hidden="true">AD</span>
+            <span class="account-menu-name"
+              >Afonso Diogo<span class="account-menu-number"
+                >Sócio nº 0042</span
+              ></span
+            >
+            <span class="sr-only">Abrir o menu da conta</span>
+          </summary>
+          <div class="account-menu-panel">
+            <p class="account-menu-email">afonso.diogo@email.pt</p>
+            <ul class="account-menu-list">
+              <li><a href="profile.html">O meu perfil</a></li>
+              <li><a href="bookings.html">As minhas reservas</a></li>
+              <li><a href="invoices.html">Faturas</a></li>
+              <li><a href="bids.html">Os meus lances</a></li>
+              <li><a href="account.html">Dados da conta</a></li>
+            </ul>
+            <a class="account-menu-logout" href="../index.html"
+              >Terminar sessão</a
+            >
+          </div>
+        </details>
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="profile.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="profile.html"
+          >O meu perfil (Afonso · 0042)</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <div class="profile">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li aria-current="page">O meu perfil</li>
+          </ol>
+        </nav>
+        <div class="profile-grid">
+          <aside class="profile-sidebar" aria-label="A minha conta">
+            <div class="profile-user">
+              <span class="avatar-large" aria-hidden="true">AD</span>
+              <p class="profile-user-name">
+                Afonso Diogo<span>Sócio nº 0042 · válido até 12/27</span>
+              </p>
+            </div>
+            <!-- Desktop: list of sections -->
+            <ul class="profile-links">
+              <li>
+                <a class="profile-link" href="profile.html" aria-current="page"
+                  >Resumo</a
+                >
+              </li>
+              <li>
+                <a class="profile-link" href="bookings.html"
+                  >As minhas reservas</a
+                >
+              </li>
+              <li><a class="profile-link" href="invoices.html">Faturas</a></li>
+              <li>
+                <a class="profile-link" href="bids.html">Os meus lances</a>
+              </li>
+              <li>
+                <a class="profile-link" href="account.html">Dados da conta</a>
+              </li>
+            </ul>
+            <!-- Mobile: the same list -->
+            <details class="profile-menu-mobile">
+              <summary>☰ Menu da conta <span>Resumo</span></summary>
+              <ul class="profile-links-mobile">
+                <li>
+                  <a
+                    class="profile-link"
+                    href="profile.html"
+                    aria-current="page"
+                    >Resumo</a
+                  >
+                </li>
+                <li>
+                  <a class="profile-link" href="bookings.html"
+                    >As minhas reservas</a
+                  >
+                </li>
+                <li>
+                  <a class="profile-link" href="invoices.html">Faturas</a>
+                </li>
+                <li>
+                  <a class="profile-link" href="bids.html">Os meus lances</a>
+                </li>
+                <li>
+                  <a class="profile-link" href="account.html">Dados da conta</a>
+                </li>
+              </ul>
+            </details>
+            <a class="profile-logout" href="../index.html">Terminar sessão</a>
+          </aside>
+
+          <section class="profile-content" aria-labelledby="title-profile">
+            <div class="profile-heading">
+              <h1 class="title-h2" id="title-profile">Olá, Afonso</h1>
+              <p class="marker">o teu cartão, as tuas cassetes</p>
+            </div>
+            <ul class="stats" role="list">
+              <li class="stat-mustard">
+                <p class="stat-label">Alugueres ativos</p>
+                <p class="stat-value">2</p>
+                <p class="stat-note">Blade Runner e Ghostbusters</p>
+              </li>
+              <li class="stat-white">
+                <p class="stat-label">Próxima devolução</p>
+                <p class="stat-value">Seg 19/10</p>
+                <p class="stat-note">Blade Runner · até 20h</p>
+              </li>
+              <li class="stat-white">
+                <p class="stat-label">Gasto em 2026</p>
+                <p class="stat-value">42,50 €</p>
+                <p class="stat-note">em 9 alugueres</p>
+              </li>
+              <li class="stat-teal">
+                <p class="stat-label">Lances ativos</p>
+                <p class="stat-value">1</p>
+                <p class="stat-note">Poltergeist · a ganhar</p>
+              </li>
+            </ul>
+            <div class="profile-row">
+              <div
+                class="member-card"
+                role="img"
+                aria-label="Cartão de sócio de Afonso Diogo, número 0042"
+              >
+                <div class="member-card-header">
+                  <img class="tape-icon" src="../images/tape.svg" alt="" /><span
+                    >WOOGIE BOOGIE VIDEO CLUB</span
+                  ><span>SÓCIO</span>
+                </div>
+                <div class="member-card-stripes">
+                  <span class="stripe-red"></span>
+                  <span class="stripe-mustard"></span>
+                  <span class="stripe-teal"></span>
+                </div>
+                <p class="member-card-title">Cartão de sócio</p>
+                <div class="member-card-data">
+                  <div>
+                    <span class="member-card-label">Nome</span
+                    ><span class="member-card-value">Afonso Diogo</span>
+                  </div>
+                  <div>
+                    <span class="member-card-label">Nº de sócio</span
+                    ><span class="member-card-number-highlight">0042</span>
+                  </div>
+                </div>
+                <div class="member-card-footer">
+                  <span class="barcode"></span>
+                  <div class="member-card-expiry">
+                    <span class="member-card-label">Válido até</span>12/27
+                  </div>
+                </div>
+              </div>
+              <article class="panel">
+                <h2 class="card-title">Os meus lances</h2>
+                <div class="profile-item">
+                  <span class="profile-poster-pink" aria-hidden="true"
+                    >POSTER</span
+                  >
+                  <p class="profile-item-text">
+                    <strong>Poltergeist (1982)</strong>
+                    <span>O teu lance: 45 € · o mais alto</span>
+                    <span class="mono-tag">Termina em 02:14:35</span>
+                  </p>
+                  <span class="badge-available">A ganhar</span>
+                </div>
+                <a class="link" href="auction.html">Ver leilão →</a>
+              </article>
+            </div>
+            <article class="panel">
+              <h2 class="card-title">Reservas ativas</h2>
+              <div class="profile-item">
+                <span class="profile-poster-night" aria-hidden="true"
+                  >POSTER</span
+                >
+                <p class="profile-item-text">
+                  <strong>Reserva Nº 000124</strong>
+                  <span>Blade Runner (3 dias) · Ghostbusters (5 dias)</span>
+                  <span class="mono-tag"
+                    >Levantar sex 16/10 até 20h · pago</span
+                  >
+                </p>
+                <span class="badge-reserved">Reservada</span>
+                <a class="button-table" href="#">Ver talão</a>
+              </div>
+              <a class="link" href="bookings.html">Ver todas as reservas →</a>
+            </article>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+                class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="profile.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="team.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

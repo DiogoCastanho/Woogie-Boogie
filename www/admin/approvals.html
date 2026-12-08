@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aprovações · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Aprovações."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html" aria-current="page"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="approvals.html"
+                    aria-current="page"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Aprovações</h1>
+            <p class="topbar-subtitle">
+              Filmes enviados pela equipa. Só entram no catálogo depois de
+              aprovados.
+            </p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li>
+                <a class="chip" href="#" aria-current="true">Pendentes (2)</a>
+              </li>
+              <li><a class="chip" href="#">Aprovados</a></li>
+              <li><a class="chip" href="#">Rejeitados</a></li>
+            </ul>
+          </div>
+          <div class="approvals">
+            <ul class="request-list" role="list" aria-label="Pedidos pendentes">
+              <li>
+                <a class="request-item" href="#" aria-current="true">
+                  <span class="request-poster-pink" aria-hidden="true"
+                    >POSTER</span
+                  >
+                  <span class="request-item-text"
+                    >The Dark Crystal (1982)<span
+                      >Inês Duarte · há 2 horas</span
+                    ></span
+                  >
+                  <span class="badge-reserved">Pendente</span>
+                </a>
+              </li>
+              <li>
+                <a class="request-item" href="#">
+                  <span class="request-poster-teal" aria-hidden="true"
+                    >POSTER</span
+                  >
+                  <span class="request-item-text"
+                    >Labyrinth (1986)<span>Inês Duarte · ontem</span></span
+                  >
+                  <span class="badge-reserved">Pendente</span>
+                </a>
+              </li>
+            </ul>
+
+            <article class="panel">
+              <p class="eyebrow">Pedido de Inês Duarte · 07/12 às 10:14</p>
+              <div class="request-detail">
+                <div class="request-images">
+                  <figure class="request-cover">
+                    <span class="request-cover-image" aria-hidden="true"
+                      >POSTER</span
+                    >
+                    <figcaption>Capa</figcaption>
+                  </figure>
+                  <figure class="request-cover">
+                    <span class="request-spine-image" aria-hidden="true"
+                      >THE DARK CRYSTAL</span
+                    >
+                    <figcaption>Lombada</figcaption>
+                  </figure>
+                </div>
+                <div class="request-info">
+                  <h2 class="title-h3">The Dark Crystal</h2>
+                  <p class="mono-tag">1982 · 93 min · Infantil · M/6</p>
+                  <dl class="data-list">
+                    <div>
+                      <dt>Realização</dt>
+                      <dd>Jim Henson</dd>
+                    </div>
+                    <div>
+                      <dt>Elenco</dt>
+                      <dd>Jim Henson, Kathryn Mullen</dd>
+                    </div>
+                    <div>
+                      <dt>Preço por dia</dt>
+                      <dd>1,00 €</dd>
+                    </div>
+                    <div>
+                      <dt>Cópias a criar</dt>
+                      <dd>2 cassetes</dd>
+                    </div>
+                  </dl>
+                  <p>
+                    Numa terra distante, o último dos Gelflings parte numa
+                    missão para restaurar o cristal partido e devolver o
+                    equilíbrio ao mundo.
+                  </p>
+                </div>
+              </div>
+              <form class="form" action="#" onsubmit="return false;" method="post">
+                <div class="field">
+                  <label class="field-label" for="reason"
+                    >Motivo da rejeição (se rejeitares)</label
+                  >
+                  <textarea
+                    class="field-input"
+                    id="reason"
+                    name="reason"
+                    rows="3"
+                    placeholder="Ex.: a capa está desfocada, envia outra imagem."
+                  ></textarea>
+                </div>
+                <!-- Implemented in phase 2 -->
+                <div class="button-row">
+                  <button class="button-teal" type="button">
+                    Aprovar e publicar
+                  </button>
+                  <button class="button-white" type="button">Rejeitar</button>
+                </div>
+              </form>
+            </article>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

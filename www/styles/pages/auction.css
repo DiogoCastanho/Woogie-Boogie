@@ -1,7 +1,4 @@
-/* ==========================================================================
-   Woogie Boogie Video Club — auction.css
-   Auction page only (auction.html), in page order.
-   ========================================================================== */
+/* Auction page */
 
 /* ---------- Featured auction ---------- */
 .featured-auction {
@@ -127,7 +124,6 @@
   color: var(--color-white);
 }
 
-/* ---------- Reset ---------- */
 ol[role="list"] {
   list-style: none;
   padding: 0;
@@ -193,9 +189,7 @@ ol[role="list"] {
   font-weight: 700;
 }
 
-/* ==========================================================================
-   Responsive (widest breakpoint first)
-   ========================================================================== */
+/* ========== Responsive ========== */
 @media (max-width: 960px) {
   .featured-auction {
     grid-template-columns: 1fr;

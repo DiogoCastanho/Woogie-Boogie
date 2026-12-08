@@ -1,7 +1,4 @@
-/* ==========================================================================
-   Woogie Boogie Video Club — movie.css
-   Movie page only (movie.html), in page order.
-   ========================================================================== */
+/* Movie page */
 
 /* ---------- Back bar ---------- */
 .back-bar {
@@ -21,7 +18,7 @@
   border-left: 2px solid rgba(29, 26, 43, 0.25);
 }
 
-/* ---------- Movie detail (cover · info · rental slip) ---------- */
+/* ---------- Movie detail ---------- */
 .movie-detail {
   width: 100%;
   max-width: calc(var(--max-width) + 2 * var(--gutter));
@@ -33,7 +30,6 @@
   align-items: start;
 }
 
-/* ---------- VHS cover ---------- */
 .vhs-cover-large {
   display: flex;
   flex-direction: column;
@@ -61,7 +57,6 @@
   font-size: 17px;
 }
 
-/* ---------- Movie detail (cover · info · rental slip) ---------- */
 .movie-detail-info {
   display: grid;
   gap: 20px;
@@ -71,7 +66,6 @@
   gap: 8px;
 }
 
-/* ---------- Pills / chips ---------- */
 .chip-mono:hover {
   background: var(--color-paper-dark);
 }
@@ -108,7 +102,6 @@
   color: var(--color-night);
 }
 
-/* Copy availability: one mini tape per copy */
 .copy-tapes {
   display: flex;
   flex-wrap: wrap;
@@ -183,12 +176,10 @@
   background: var(--color-red);
 }
 
-/* ---------- Rental slip ---------- */
 .rental-slip .form {
   gap: 14px;
 }
 
-/* ---------- Buttons ---------- */
 .button-mustard-wide:hover {
   transform: translate(-1px, -1px);
   box-shadow: 5px 5px 0 var(--color-ink);
@@ -222,7 +213,6 @@
   width: 100%;
 }
 
-/* ---------- VHS cover ---------- */
 .vhs-cover-poster-red {
   position: relative;
   display: grid;
@@ -260,9 +250,7 @@
   font-family: "Righteous", sans-serif;
 }
 
-/* ==========================================================================
-   Responsive (widest breakpoint first)
-   ========================================================================== */
+/* ========== Responsive ========== */
 @media (max-width: 1180px) {
   .movie-detail {
     grid-template-columns: 260px 1fr;

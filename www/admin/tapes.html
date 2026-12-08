@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cassetes · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Cassetes."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li>
+              <a class="sidebar-link" href="tapes.html" aria-current="page"
+                >Cassetes</a
+              >
+            </li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li>
+                  <a class="sidebar-link" href="tapes.html" aria-current="page"
+                    >Cassetes</a
+                  >
+                </li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Cassetes</h1>
+            <p class="topbar-subtitle">Inventário físico de cassetes VHS</p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <ul class="stats" role="list">
+            <li class="stat-white">
+              <p class="stat-label">Total</p>
+              <p class="stat-value">128</p>
+              <p class="stat-note">cassetes VHS</p>
+            </li>
+            <li class="stat-teal">
+              <p class="stat-label">Disponíveis</p>
+              <p class="stat-value">84</p>
+              <p class="stat-note">nas prateleiras</p>
+            </li>
+            <li class="stat-mustard">
+              <p class="stat-label">Alugadas</p>
+              <p class="stat-value">38</p>
+              <p class="stat-note">com sócios</p>
+            </li>
+            <li class="stat-pink">
+              <p class="stat-label">Danificadas</p>
+              <p class="stat-value">3</p>
+              <p class="stat-note">fora de uso</p>
+            </li>
+          </ul>
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li><a class="chip" href="#" aria-current="true">Todas</a></li>
+              <li><a class="chip" href="#">Disponíveis</a></li>
+              <li><a class="chip" href="#">Alugadas</a></li>
+              <li><a class="chip" href="#">Em leilão</a></li>
+              <li><a class="chip" href="#">Danificadas</a></li>
+            </ul>
+            <button class="button-small" type="button" popovertarget="add-tape">
+              + Registar cassete
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Inventário de cassetes
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Código</th>
+                  <th scope="col">Filme</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col">Adquirida</th>
+                  <th scope="col">Em uso</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Código">WB-VHS-0001</td>
+                  <td data-label="Filme">Blade Runner</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Disponível</span>
+                  </td>
+                  <td data-label="Adquirida">04/09/2026</td>
+                  <td data-label="Em uso">—</td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Código">WB-VHS-0003</td>
+                  <td data-label="Filme">Blade Runner</td>
+                  <td data-label="Estado">
+                    <span class="badge-rented">Alugada</span>
+                  </td>
+                  <td data-label="Adquirida">04/09/2026</td>
+                  <td data-label="Em uso">Reserva 000122</td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Código">WB-VHS-0007</td>
+                  <td data-label="Filme">Poltergeist</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Em leilão</span>
+                  </td>
+                  <td data-label="Adquirida">10/09/2026</td>
+                  <td data-label="Em uso">Leilão #1</td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Código">WB-VHS-0019</td>
+                  <td data-label="Filme">Gremlins</td>
+                  <td data-label="Estado">
+                    <span class="badge-rented">Danificada</span>
+                  </td>
+                  <td data-label="Adquirida">12/09/2026</td>
+                  <td data-label="Em uso">Reserva 000098</td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal"
+            id="add-tape"
+            popover
+            role="dialog"
+            aria-labelledby="title-add-tape"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-add-tape">
+                  Registar cassete
+                </h2>
+                <p class="modal-subtitle">
+                  Cada cópia fica com o seu código de barras e entra logo no
+                  stock para aluguer.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="add-tape"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Cassete</p>
+              <div class="field">
+                <label class="field-label" for="tape-movie">Filme</label>
+                <span class="select"
+                  ><select
+                    class="field-input"
+                    id="tape-movie"
+                    name="tape-movie"
+                  >
+                    <option>Back to the Future (1985)</option>
+                    <option>Blade Runner (1982)</option>
+                    <option>Ghostbusters (1984)</option>
+                    <option>Poltergeist (1982)</option>
+                    <option>Willow (1988)</option></select
+                  ><i
+                    class="select-icon icon-chevron-down"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+              </div>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="tape-copies"
+                    >Nº de cópias</label
+                  >
+                  <input
+                    class="field-input"
+                    id="tape-copies"
+                    name="tape-copies"
+                    type="number"
+                    placeholder="2"
+                    min="1"
+                    max="20"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="tape-state">Estado</label>
+                  <span class="select"
+                    ><select
+                      class="field-input"
+                      id="tape-state"
+                      name="tape-state"
+                    >
+                      <option>Disponível</option>
+                      <option>Danificada</option></select
+                    ><i
+                      class="select-icon icon-chevron-down"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                </div>
+              </div>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="tape-code"
+                    >Código de barras</label
+                  >
+                  <input
+                    class="field-input"
+                    id="tape-code"
+                    name="tape-code"
+                    type="text"
+                    placeholder="WB-VHS-0418 (gerado em sequência)"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="tape-date"
+                    >Data de aquisição</label
+                  >
+                  <input
+                    class="field-input"
+                    id="tape-date"
+                    name="tape-date"
+                    type="date"
+                  />
+                </div>
+              </div>
+              <div class="modal-actions">
+                <button class="button" type="submit">Registar cassetes</button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="add-tape"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

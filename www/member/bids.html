@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Os meus lances · O meu perfil — Woogie Boogie Video Club</title>
+    <meta name="description" content="Área do sócio: os meus lances." />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/pages/profile.css" />
+    <script src="../scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <!-- Account menu -->
+        <details class="account-menu">
+          <summary class="account-menu-button">
+            <span class="avatar" aria-hidden="true">AD</span>
+            <span class="account-menu-name"
+              >Afonso Diogo<span class="account-menu-number"
+                >Sócio nº 0042</span
+              ></span
+            >
+            <span class="sr-only">Abrir o menu da conta</span>
+          </summary>
+          <div class="account-menu-panel">
+            <p class="account-menu-email">afonso.diogo@email.pt</p>
+            <ul class="account-menu-list">
+              <li><a href="profile.html">O meu perfil</a></li>
+              <li><a href="bookings.html">As minhas reservas</a></li>
+              <li><a href="invoices.html">Faturas</a></li>
+              <li><a href="bids.html">Os meus lances</a></li>
+              <li><a href="account.html">Dados da conta</a></li>
+            </ul>
+            <a class="account-menu-logout" href="../index.html"
+              >Terminar sessão</a
+            >
+          </div>
+        </details>
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="profile.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="profile.html"
+          >O meu perfil (Afonso · 0042)</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <div class="profile">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="profile.html">O meu perfil</a></li>
+            <li aria-current="page">Os meus lances</li>
+          </ol>
+        </nav>
+        <div class="profile-grid">
+          <aside class="profile-sidebar" aria-label="A minha conta">
+            <div class="profile-user">
+              <span class="avatar-large" aria-hidden="true">AD</span>
+              <p class="profile-user-name">
+                Afonso Diogo<span>Sócio nº 0042 · válido até 12/27</span>
+              </p>
+            </div>
+            <!-- Desktop: list of sections -->
+            <ul class="profile-links">
+              <li><a class="profile-link" href="profile.html">Resumo</a></li>
+              <li>
+                <a class="profile-link" href="bookings.html"
+                  >As minhas reservas</a
+                >
+              </li>
+              <li><a class="profile-link" href="invoices.html">Faturas</a></li>
+              <li>
+                <a class="profile-link" href="bids.html" aria-current="page"
+                  >Os meus lances</a
+                >
+              </li>
+              <li>
+                <a class="profile-link" href="account.html">Dados da conta</a>
+              </li>
+            </ul>
+            <!-- Mobile: the same list -->
+            <details class="profile-menu-mobile">
+              <summary>☰ Menu da conta <span>Os meus lances</span></summary>
+              <ul class="profile-links-mobile">
+                <li><a class="profile-link" href="profile.html">Resumo</a></li>
+                <li>
+                  <a class="profile-link" href="bookings.html"
+                    >As minhas reservas</a
+                  >
+                </li>
+                <li>
+                  <a class="profile-link" href="invoices.html">Faturas</a>
+                </li>
+                <li>
+                  <a class="profile-link" href="bids.html" aria-current="page"
+                    >Os meus lances</a
+                  >
+                </li>
+                <li>
+                  <a class="profile-link" href="account.html">Dados da conta</a>
+                </li>
+              </ul>
+            </details>
+            <a class="profile-logout" href="../index.html">Terminar sessão</a>
+          </aside>
+
+          <section class="profile-content" aria-labelledby="title-profile">
+            <div class="profile-heading">
+              <h1 class="title-h2" id="title-profile">Os meus lances</h1>
+              <p class="marker">a contagem decrescente não perdoa</p>
+            </div>
+            <ul class="stats" role="list">
+              <li class="stat-mustard">
+                <p class="stat-label">Lances ativos</p>
+                <p class="stat-value">2</p>
+                <p class="stat-note">1 a ganhar · 1 ultrapassado</p>
+              </li>
+              <li class="stat-teal">
+                <p class="stat-label">Leilões ganhos</p>
+                <p class="stat-value">1</p>
+                <p class="stat-note">E.T. (1.ª edição)</p>
+              </li>
+              <li class="stat-white">
+                <p class="stat-label">Total licitado</p>
+                <p class="stat-value">214 €</p>
+                <p class="stat-note">em 4 leilões</p>
+              </li>
+            </ul>
+            <div class="toolbar">
+              <ul class="chips" aria-label="Filtrar">
+                <li>
+                  <a class="chip" href="#" aria-current="true">Ativos (2)</a>
+                </li>
+                <li><a class="chip" href="#">Ganhos (1)</a></li>
+                <li><a class="chip" href="#">Perdidos (1)</a></li>
+                <li><a class="chip" href="#">Todos</a></li>
+              </ul>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <caption class="sr-only">
+                  Os meus lances
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Leilão</th>
+                    <th scope="col">O teu lance</th>
+                    <th scope="col">Lance atual</th>
+                    <th scope="col">Termina em</th>
+                    <th scope="col">Estado</th>
+                    <th scope="col"><span class="sr-only">Ações</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Leilão">Poltergeist (1982)</td>
+                    <td data-label="O teu lance">45 €</td>
+                    <td data-label="Lance atual">45 €</td>
+                    <td data-label="Termina em">02:14:35</td>
+                    <td data-label="Estado">
+                      <span class="badge-available">A ganhar</span>
+                    </td>
+                    <td>
+                      <a class="button-table" href="auction.html">Ver leilão</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Leilão">Tron (1982)</td>
+                    <td data-label="O teu lance">55 €</td>
+                    <td data-label="Lance atual">60 €</td>
+                    <td data-label="Termina em">05:48:12</td>
+                    <td data-label="Estado">
+                      <span class="badge-rented">Ultrapassado</span>
+                    </td>
+                    <td>
+                      <a class="button-table-red" href="auction.html"
+                        >Licitar</a
+                      >
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Leilão">E.T. (1.ª edição)</td>
+                    <td data-label="O teu lance">55 €</td>
+                    <td data-label="Lance atual">55 €</td>
+                    <td data-label="Termina em">Terminado</td>
+                    <td data-label="Estado">
+                      <span class="badge-available">Ganho</span>
+                    </td>
+                    <td>
+                      <a class="button-table" href="invoices.html">Fatura</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Leilão">Gremlins (1984)</td>
+                    <td data-label="O teu lance">38 €</td>
+                    <td data-label="Lance atual">41 €</td>
+                    <td data-label="Termina em">Terminado</td>
+                    <td data-label="Estado">
+                      <span class="badge-rented">Perdido</span>
+                    </td>
+                    <td><a class="button-table" href="auction.html">Ver</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small-note">
+              Se ganhares, a cassete fica reservada 7 dias e recebes a fatura
+              para pagar online ou ao balcão.
+            </p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+                class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="profile.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="team.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

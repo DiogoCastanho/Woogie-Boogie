@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filmes · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Filmes."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li>
+              <a class="sidebar-link" href="movies.html" aria-current="page"
+                >Filmes</a
+              >
+            </li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li>
+                  <a class="sidebar-link" href="movies.html" aria-current="page"
+                    >Filmes</a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Filmes</h1>
+            <p class="topbar-subtitle">
+              Catálogo completo: 120 títulos, 6 por aprovar
+            </p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li><a class="chip" href="#" aria-current="true">Todos</a></li>
+              <li><a class="chip" href="#">Aprovados</a></li>
+              <li><a class="chip" href="#">Pendentes (2)</a></li>
+              <li><a class="chip" href="#">Rejeitados</a></li>
+            </ul>
+            <button
+              class="button-small"
+              type="button"
+              popovertarget="add-movie"
+            >
+              + Adicionar filme
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Filmes do catálogo
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Filme</th>
+                  <th scope="col">Género</th>
+                  <th scope="col">Class.</th>
+                  <th scope="col">€/dia</th>
+                  <th scope="col">Cópias</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Filme">Blade Runner (1982)</td>
+                  <td data-label="Género">Ficção científica</td>
+                  <td data-label="Class.">M/16</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">4</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Aprovado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Ghostbusters (1984)</td>
+                  <td data-label="Género">Comédia</td>
+                  <td data-label="Class.">M/12</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">3</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Aprovado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Back to the Future (1985)</td>
+                  <td data-label="Género">Aventura</td>
+                  <td data-label="Class.">M/12</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">5</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Aprovado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Poltergeist (1982)</td>
+                  <td data-label="Género">Terror</td>
+                  <td data-label="Class.">M/16</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">2</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Aprovado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">The Dark Crystal (1982)</td>
+                  <td data-label="Género">Infantil</td>
+                  <td data-label="Class.">M/6</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">2</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Pendente</span>
+                  </td>
+                  <td>
+                    <button
+                      class="button-table-red"
+                      type="button"
+                      popovertarget="review-movie"
+                    >
+                      Rever
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Willow (1988)</td>
+                  <td data-label="Género">Aventura</td>
+                  <td data-label="Class.">M/6</td>
+                  <td data-label="€/dia">1,00 €</td>
+                  <td data-label="Cópias">1</td>
+                  <td data-label="Estado">
+                    <span class="badge-new">Rejeitado</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal-wide"
+            id="add-movie"
+            popover
+            role="dialog"
+            aria-labelledby="title-add-movie"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-add-movie">
+                  Adicionar filme
+                </h2>
+                <p class="modal-subtitle">
+                  Como administrador, o filme é publicado logo no catálogo, sem
+                  passar por aprovação.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="add-movie"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Dados do filme</p>
+              <div class="modal-columns">
+                <div class="upload-group">
+                  <label class="upload" for="movie-cover">
+                    <input
+                      class="sr-only"
+                      id="movie-cover"
+                      name="movie-cover"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Foto da capa</span>
+                    <span class="upload-hint">JPG/PNG · 2:3</span>
+                  </label>
+                  <label class="upload" for="movie-spine">
+                    <input
+                      class="sr-only"
+                      id="movie-spine"
+                      name="movie-spine"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Lombada</span>
+                    <span class="upload-hint">JPG · vertical</span>
+                  </label>
+                </div>
+                <div class="modal-fields">
+                  <div class="field">
+                    <label class="field-label" for="movie-title">Título</label>
+                    <input
+                      class="field-input"
+                      id="movie-title"
+                      name="movie-title"
+                      type="text"
+                      placeholder="Ex.: The NeverEnding Story"
+                      required
+                    />
+                  </div>
+                  <div class="modal-row-3">
+                    <div class="field">
+                      <label class="field-label" for="movie-year">Ano</label>
+                      <input
+                        class="field-input"
+                        id="movie-year"
+                        name="movie-year"
+                        type="number"
+                        placeholder="1984"
+                        min="1900"
+                        max="2026"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-duration"
+                        >Duração (min)</label
+                      >
+                      <input
+                        class="field-input"
+                        id="movie-duration"
+                        name="movie-duration"
+                        type="number"
+                        placeholder="102"
+                        min="1"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-price"
+                        >Preço por dia</label
+                      >
+                      <input
+                        class="field-input"
+                        id="movie-price"
+                        name="movie-price"
+                        type="number"
+                        placeholder="1,00 €"
+                        min="0"
+                        step="0.01"
+                      />
+                    </div>
+                  </div>
+                  <div class="modal-row">
+                    <div class="field">
+                      <label class="field-label" for="movie-genre"
+                        >Género</label
+                      >
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="movie-genre"
+                          name="movie-genre"
+                        >
+                          <option>Ação</option>
+                          <option>Aventura</option>
+                          <option>Comédia</option>
+                          <option>Drama</option>
+                          <option>Fantasia</option>
+                          <option>Ficção científica</option>
+                          <option>Infantil</option>
+                          <option>Musical</option>
+                          <option>Terror</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-rating"
+                        >Classificação</label
+                      >
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="movie-rating"
+                          name="movie-rating"
+                        >
+                          <option>M/6</option>
+                          <option>M/12</option>
+                          <option>M/14</option>
+                          <option>M/16</option>
+                          <option>M/18</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-director"
+                      >Realização</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-director"
+                      name="movie-director"
+                      type="text"
+                      placeholder="Ex.: Wolfgang Petersen"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-cast"
+                      >Elenco principal (separado por vírgulas)</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-cast"
+                      name="movie-cast"
+                      type="text"
+                      placeholder="Ex.: Barret Oliver, Noah Hathaway"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-synopsis"
+                      >Sinopse</label
+                    >
+                    <textarea
+                      class="field-input"
+                      id="movie-synopsis"
+                      name="movie-synopsis"
+                      rows="3"
+                      placeholder="Uma frase ou duas sobre o filme."
+                    ></textarea>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-copies"
+                      >Nº de cassetes a criar</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-copies"
+                      name="movie-copies"
+                      type="number"
+                      placeholder="2"
+                      min="1"
+                      max="20"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="modal-actions">
+                <button class="button" type="submit">
+                  Publicar no catálogo
+                </button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="add-movie"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal-wide"
+            id="review-movie"
+            popover
+            role="dialog"
+            aria-labelledby="title-review-movie"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-review-movie">Rever filme</h2>
+                <p class="modal-subtitle">
+                  Pedido de Inês Duarte · 07/12 às 10:14
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="review-movie"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <div class="review">
+                <div class="upload-group">
+                  <span class="review-cover" aria-hidden="true">POSTER</span>
+                  <span class="review-spine" aria-hidden="true"
+                    >THE DARK CRYSTAL</span
+                  >
+                </div>
+                <div class="review-info">
+                  <p class="modal-title">The Dark Crystal</p>
+                  <p class="mono-tag">1982 · 93 min · Infantil · M/6</p>
+                  <dl class="data-list">
+                    <div>
+                      <dt>Realização</dt>
+                      <dd>Jim Henson</dd>
+                    </div>
+                    <div>
+                      <dt>Elenco</dt>
+                      <dd>Jim Henson, Kathryn Mullen</dd>
+                    </div>
+                    <div>
+                      <dt>Preço por dia</dt>
+                      <dd>1,00 €</dd>
+                    </div>
+                    <div>
+                      <dt>Cópias a criar</dt>
+                      <dd>2 cassetes</dd>
+                    </div>
+                  </dl>
+                  <p class="modal-subtitle">
+                    Numa terra distante, o último dos Gelflings parte numa
+                    missão para restaurar o cristal partido e devolver o
+                    equilíbrio ao mundo.
+                  </p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="review-reason"
+                  >Motivo da rejeição (se rejeitares)</label
+                >
+                <textarea
+                  class="field-input"
+                  id="review-reason"
+                  name="review-reason"
+                  rows="3"
+                  placeholder="Ex.: a capa está desfocada, envia outra imagem."
+                ></textarea>
+              </div>
+              <div class="modal-actions">
+                <button class="button-teal" type="submit">
+                  Aprovar e publicar
+                </button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="review-movie"
+                  popovertargetaction="hide"
+                >
+                  Rejeitar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

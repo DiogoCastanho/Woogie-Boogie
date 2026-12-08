@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faturação · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Faturação."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+            <li>
+              <a class="sidebar-link" href="billing.html" aria-current="page"
+                >Faturação</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li><a class="sidebar-link" href="team.html">Equipa</a></li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="billing.html"
+                    aria-current="page"
+                    >Faturação</a
+                  >
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Faturação</h1>
+            <p class="topbar-subtitle">
+              Faturas e pagamentos (cartão e MB WAY via Stripe, dinheiro ao
+              balcão)
+            </p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <ul class="stats" role="list">
+            <li class="stat-teal">
+              <p class="stat-label">Faturado em dezembro</p>
+              <p class="stat-value">612,40 €</p>
+              <p class="stat-note">84 faturas</p>
+            </li>
+            <li class="stat-mustard">
+              <p class="stat-label">Por pagar</p>
+              <p class="stat-value">24,00 €</p>
+              <p class="stat-note">3 faturas em aberto</p>
+            </li>
+            <li class="stat-pink">
+              <p class="stat-label">Pagamentos falhados</p>
+              <p class="stat-value">2</p>
+              <p class="stat-note">últimos 7 dias</p>
+            </li>
+            <li class="stat-white">
+              <p class="stat-label">Multas de atraso</p>
+              <p class="stat-value">18,50 €</p>
+              <p class="stat-note">este mês</p>
+            </li>
+          </ul>
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li><a class="chip" href="#" aria-current="true">Todas</a></li>
+              <li><a class="chip" href="#">Pagas</a></li>
+              <li><a class="chip" href="#">Em aberto</a></li>
+              <li><a class="chip" href="#">Falhadas</a></li>
+              <li><a class="chip" href="#">Reembolsadas</a></li>
+            </ul>
+            <button
+              class="button-small"
+              type="button"
+              popovertarget="export-csv"
+            >
+              Exportar CSV
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Faturas
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Nº fatura</th>
+                  <th scope="col">Sócio · Referente a</th>
+                  <th scope="col">Método</th>
+                  <th scope="col">Data</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col">Total</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Nº fatura">WB-2026/000050</td>
+                  <td data-label="Sócio · Referente a">
+                    Afonso Diogo · Reserva 000124
+                  </td>
+                  <td data-label="Método">Cartão · pi_3QxF…</td>
+                  <td data-label="Data">14/10 21:03</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Paga</span>
+                  </td>
+                  <td data-label="Total">8,00 €</td>
+                  <td>
+                    <button class="button-table" type="button">PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº fatura">WB-2026/000049</td>
+                  <td data-label="Sócio · Referente a">
+                    Rui Costa · Reserva 000123
+                  </td>
+                  <td data-label="Método">MB WAY</td>
+                  <td data-label="Data">14/10 18:40</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Em aberto</span>
+                  </td>
+                  <td data-label="Total">4,00 €</td>
+                  <td>
+                    <button class="button-table" type="button">PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº fatura">WB-2026/000048</td>
+                  <td data-label="Sócio · Referente a">
+                    Ana Lopes · Reserva 000122
+                  </td>
+                  <td data-label="Método">Dinheiro (balcão)</td>
+                  <td data-label="Data">14/10 18:05</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Paga</span>
+                  </td>
+                  <td data-label="Total">6,00 €</td>
+                  <td>
+                    <button class="button-table" type="button">PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº fatura">WB-2026/000047</td>
+                  <td data-label="Sócio · Referente a">
+                    João Pereira · Multa 000110
+                  </td>
+                  <td data-label="Método">Cartão · falhou</td>
+                  <td data-label="Data">13/10 10:12</td>
+                  <td data-label="Estado">
+                    <span class="badge-rented">Falhada</span>
+                  </td>
+                  <td data-label="Total">3,00 €</td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nº fatura">WB-2026/000045</td>
+                  <td data-label="Sócio · Referente a">
+                    Rita Alves · Leilão E.T.
+                  </td>
+                  <td data-label="Método">MB WAY</td>
+                  <td data-label="Data">09/11 10:12</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Paga</span>
+                  </td>
+                  <td data-label="Total">55,00 €</td>
+                  <td>
+                    <button class="button-table" type="button">PDF</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal"
+            id="export-csv"
+            popover
+            role="dialog"
+            aria-labelledby="title-export-csv"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-export-csv">Exportar CSV</h2>
+                <p class="modal-subtitle">
+                  Descarrega as faturas do período e do estado que escolheres.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="export-csv"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Filtros</p>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="export-from">De</label>
+                  <input
+                    class="field-input"
+                    id="export-from"
+                    name="export-from"
+                    type="date"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="export-to">Até</label>
+                  <input
+                    class="field-input"
+                    id="export-to"
+                    name="export-to"
+                    type="date"
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="export-state">Estado</label>
+                <span class="select"
+                  ><select
+                    class="field-input"
+                    id="export-state"
+                    name="export-state"
+                  >
+                    <option>Todas</option>
+                    <option>Pagas</option>
+                    <option>Em aberto</option>
+                    <option>Falhadas</option>
+                    <option>Reembolsadas</option></select
+                  ><i
+                    class="select-icon icon-chevron-down"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+              </div>
+              <div class="modal-actions">
+                <button class="button" type="submit">Exportar</button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="export-csv"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

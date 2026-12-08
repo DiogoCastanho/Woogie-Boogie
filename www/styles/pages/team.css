@@ -1,7 +1,4 @@
-/* ==========================================================================
-   Woogie Boogie Video Club — team.css
-   Team page only (team.html), in page order.
-   ========================================================================== */
+/* Team page */
 
 /* ---------- Our story ---------- */
 .story {
@@ -37,19 +34,16 @@
   text-transform: uppercase;
 }
 
-/* ---------- Text colours ---------- */
 .color-red {
   color: var(--color-red);
 }
 
-/* ---------- Our story ---------- */
 .story-numbers dd {
   font-family: var(--font-display);
   font-size: 40px;
   line-height: 1.1;
 }
 
-/* ---------- Text colours ---------- */
 .color-teal {
   color: var(--color-teal);
 }
@@ -83,7 +77,6 @@
   gap: 12px;
 }
 
-/* ---------- Badges (stickers) ---------- */
 .badge-mustard {
   display: inline-flex;
   align-items: center;
@@ -100,8 +93,7 @@
   white-space: nowrap;
 }
 
-/* ---------- The founders ---------- */
-.member-info > p:nth-child(3) {
+.member-info .member-bio {
   font-size: 17px;
   line-height: 1.5;
 }
@@ -138,7 +130,6 @@
   padding: 0;
 }
 
-/* ---------- Buttons ---------- */
 .button-white-small:hover {
   transform: translate(-1px, -1px);
   box-shadow: 5px 5px 0 var(--color-ink);
@@ -171,14 +162,12 @@
     box-shadow 0.12s ease;
 }
 
-/* ---------- The founders ---------- */
 .member-links .button-white-small {
   box-shadow: none;
   background: var(--color-paper);
   border-width: 2px;
 }
 
-/* ---------- Badges (stickers) ---------- */
 .badge-teal {
   display: inline-flex;
   align-items: center;
@@ -261,9 +250,7 @@
   max-width: 640px;
 }
 
-/* ==========================================================================
-   Responsive (widest breakpoint first)
-   ========================================================================== */
+/* ========== Responsive ========== */
 @media (max-width: 1180px) {
   .rules-grid {
     grid-template-columns: repeat(2, 1fr);

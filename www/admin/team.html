@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Equipa · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Equipa."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Visão geral</a></li>
+            <li>
+              <a class="sidebar-link" href="approvals.html"
+                >Aprovações<span class="sidebar-count">2</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+            <li><a class="sidebar-link" href="bookings.html">Reservas</a></li>
+            <li><a class="sidebar-link" href="auctions.html">Leilões</a></li>
+            <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+            <li>
+              <a class="sidebar-link" href="team.html" aria-current="page"
+                >Equipa</a
+              >
+            </li>
+            <li><a class="sidebar-link" href="billing.html">Faturação</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">DC</span>
+          <p class="sidebar-user-name">
+            Diogo Castanho<span>Administrador</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">DC</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · ADMIN</p>
+              <ul class="sidebar-links">
+                <li>
+                  <a class="sidebar-link" href="index.html">Visão geral</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="approvals.html"
+                    >Aprovações<span class="sidebar-count">2</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="movies.html">Filmes</a></li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+                <li>
+                  <a class="sidebar-link" href="bookings.html">Reservas</a>
+                </li>
+                <li>
+                  <a class="sidebar-link" href="auctions.html">Leilões</a>
+                </li>
+                <li><a class="sidebar-link" href="members.html">Sócios</a></li>
+                <li>
+                  <a class="sidebar-link" href="team.html" aria-current="page"
+                    >Equipa</a
+                  >
+                </li>
+                <li>
+                  <a class="sidebar-link" href="billing.html">Faturação</a>
+                </li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Equipa</h1>
+            <p class="topbar-subtitle">
+              Administradores e empregados com acesso ao back office
+            </p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">2</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li><a class="chip" href="#" aria-current="true">Todos</a></li>
+              <li><a class="chip" href="#">Administradores</a></li>
+              <li><a class="chip" href="#">Empregados</a></li>
+            </ul>
+            <button
+              class="button-small"
+              type="button"
+              popovertarget="add-member"
+            >
+              + Adicionar membro
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Equipa
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Nome</th>
+                  <th scope="col">Email</th>
+                  <th scope="col">Perfil</th>
+                  <th scope="col">Último acesso</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Nome">Diogo Castanho</td>
+                  <td data-label="Email">diogo@woogieboogie.pt</td>
+                  <td data-label="Perfil">
+                    <span class="badge-night">Admin</span>
+                  </td>
+                  <td data-label="Último acesso">hoje, 19:02</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nome">Afonso Costa</td>
+                  <td data-label="Email">afonso@woogieboogie.pt</td>
+                  <td data-label="Perfil">
+                    <span class="badge-night">Admin</span>
+                  </td>
+                  <td data-label="Último acesso">hoje, 17:40</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nome">Inês Duarte</td>
+                  <td data-label="Email">ines@woogieboogie.pt</td>
+                  <td data-label="Perfil">
+                    <span class="badge">Empregado</span>
+                  </td>
+                  <td data-label="Último acesso">hoje, 10:14</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Ativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table" type="button">Editar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Nome">Rui Santos</td>
+                  <td data-label="Email">rui@woogieboogie.pt</td>
+                  <td data-label="Perfil">
+                    <span class="badge">Empregado</span>
+                  </td>
+                  <td data-label="Último acesso">02/11/2026</td>
+                  <td data-label="Estado">
+                    <span class="badge">Inativo</span>
+                  </td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Reativar
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal"
+            id="add-member"
+            popover
+            role="dialog"
+            aria-labelledby="title-add-member"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-add-member">
+                  Adicionar membro
+                </h2>
+                <p class="modal-subtitle">
+                  O membro recebe um email para ativar a conta e definir a
+                  palavra-passe.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="add-member"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Dados do membro</p>
+              <div class="modal-row">
+                <div class="field">
+                  <label class="field-label" for="member-first-name"
+                    >Primeiro nome</label
+                  >
+                  <input
+                    class="field-input"
+                    id="member-first-name"
+                    name="member-first-name"
+                    type="text"
+                    placeholder="Ex.: Afonso"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="member-last-name"
+                    >Apelido</label
+                  >
+                  <input
+                    class="field-input"
+                    id="member-last-name"
+                    name="member-last-name"
+                    type="text"
+                    placeholder="Ex.: Costa"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="member-email">Email</label>
+                <input
+                  class="field-input"
+                  id="member-email"
+                  name="member-email"
+                  type="email"
+                  placeholder="nome@woogieboogie.pt"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label class="field-label" for="member-role">Função</label>
+                <span class="select"
+                  ><select
+                    class="field-input"
+                    id="member-role"
+                    name="member-role"
+                  >
+                    <option>Empregado</option>
+                    <option>Administrador</option></select
+                  ><i
+                    class="select-icon icon-chevron-down"
+                    aria-hidden="true"
+                  ></i
+                ></span>
+              </div>
+              <label class="checkbox"
+                ><input
+                  type="checkbox"
+                  id="member-invite"
+                  name="member-invite"
+                  checked
+                /><i class="checkbox-icon icon-check" aria-hidden="true"></i
+                >Enviar email para definir a palavra-passe</label
+              >
+              <div class="modal-actions">
+                <button class="button" type="submit">Adicionar membro</button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="add-member"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

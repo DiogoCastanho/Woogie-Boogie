@@ -1,0 +1,235 @@
+/* Member profile pages */
+
+/* ---------- Layout ---------- */
+.profile {
+  width: 100%;
+  max-width: calc(var(--max-width) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding: 32px var(--gutter) 72px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  align-items: start;
+  margin-top: 24px;
+}
+
+/* ---------- Side menu ---------- */
+.profile-sidebar {
+  position: sticky;
+  top: calc(var(--nav-height) + 24px);
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+}
+
+.profile-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-user-name {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.profile-user-name span {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.profile-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.profile-link {
+  display: block;
+  padding: 10px 14px;
+  border-radius: var(--radius-m);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.profile-link:hover {
+  background: var(--color-paper);
+}
+
+.profile-link[aria-current="page"] {
+  background: var(--color-mustard);
+  font-weight: 700;
+}
+
+.profile-menu-mobile {
+  display: none;
+}
+
+.profile-logout {
+  padding-inline: 14px;
+  color: var(--color-red);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ---------- Content ---------- */
+.profile-content {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+.profile-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.profile-heading h1,
+.profile-heading p {
+  margin: 0;
+}
+
+.profile-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-item-text {
+  flex: 1;
+  margin: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.profile-item-text strong {
+  font-size: 16px;
+}
+
+.profile-poster-pink {
+  flex: 0 0 56px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-pink);
+  font-family: var(--font-display);
+  font-size: 9px;
+}
+
+.profile-poster-night {
+  flex: 0 0 56px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-night);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 9px;
+}
+
+/* ---------- Account data ---------- */
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.danger-zone {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding: 24px;
+  border: 2.5px dashed var(--color-red);
+  border-radius: var(--radius-l);
+}
+
+.danger-zone p {
+  margin: 0;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 1024px) {
+  .profile-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-sidebar {
+    position: static;
+  }
+
+  .profile-links {
+    display: none;
+  }
+
+  .profile-menu-mobile {
+    display: block;
+  }
+
+  .profile-menu-mobile summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border: var(--stroke-thin);
+    border-radius: var(--radius-m);
+    font-weight: 700;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .profile-menu-mobile summary span {
+    color: var(--color-red);
+    font-family: var(--font-mono);
+    font-size: 12px;
+  }
+
+  .profile-links-mobile {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 4px;
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+}

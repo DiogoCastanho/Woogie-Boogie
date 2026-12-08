@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Os meus pedidos · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Os meus pedidos."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · EMPREGADO</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Balcão</a></li>
+            <li>
+              <a class="sidebar-link" href="pickups.html"
+                >Reservas do dia<span class="sidebar-count">6</span></a
+              >
+            </li>
+            <li>
+              <a class="sidebar-link" href="returns.html"
+                >Devoluções<span class="sidebar-count">3</span></a
+              >
+            </li>
+            <li>
+              <a class="sidebar-link" href="requests.html" aria-current="page"
+                >Os meus pedidos<span class="sidebar-count">1</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">ID</span>
+          <p class="sidebar-user-name">
+            Inês Duarte<span>Empregada de balcão</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">ID</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · EMPREGADO</p>
+              <ul class="sidebar-links">
+                <li><a class="sidebar-link" href="index.html">Balcão</a></li>
+                <li>
+                  <a class="sidebar-link" href="pickups.html"
+                    >Reservas do dia<span class="sidebar-count">6</span></a
+                  >
+                </li>
+                <li>
+                  <a class="sidebar-link" href="returns.html"
+                    >Devoluções<span class="sidebar-count">3</span></a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="requests.html"
+                    aria-current="page"
+                    >Os meus pedidos<span class="sidebar-count">1</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Os meus pedidos</h1>
+            <p class="topbar-subtitle">Filmes que enviaste para aprovação</p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">3</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li>
+                <a class="chip" href="#" aria-current="true">Pendentes (1)</a>
+              </li>
+              <li><a class="chip" href="#">Aprovados</a></li>
+              <li><a class="chip" href="#">Rejeitados</a></li>
+              <li><a class="chip" href="#">Todos</a></li>
+            </ul>
+            <button
+              class="button-small"
+              type="button"
+              popovertarget="add-movie"
+            >
+              + Adicionar filme
+            </button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Os meus pedidos
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Filme</th>
+                  <th scope="col">Enviado</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col">Revisto por</th>
+                  <th scope="col">Motivo</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Filme">The Dark Crystal</td>
+                  <td data-label="Enviado">07/12 10:14</td>
+                  <td data-label="Estado">
+                    <span class="badge-reserved">Pendente</span>
+                  </td>
+                  <td data-label="Revisto por">—</td>
+                  <td data-label="Motivo">A aguardar revisão</td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Ghostbusters</td>
+                  <td data-label="Enviado">04/09</td>
+                  <td data-label="Estado">
+                    <span class="badge-available">Aprovado</span>
+                  </td>
+                  <td data-label="Revisto por">Afonso Costa</td>
+                  <td data-label="Motivo">—</td>
+                  <td>
+                    <button class="button-table" type="button">Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Filme">Willow</td>
+                  <td data-label="Enviado">01/09</td>
+                  <td data-label="Estado">
+                    <span class="badge-new">Rejeitado</span>
+                  </td>
+                  <td data-label="Revisto por">Diogo Castanho</td>
+                  <td data-label="Motivo">
+                    A capa está desfocada, envia outra imagem.
+                  </td>
+                  <td>
+                    <button
+                      class="button-table-red"
+                      type="button"
+                      popovertarget="fix-request"
+                    >
+                      Corrigir
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal-wide"
+            id="add-movie"
+            popover
+            role="dialog"
+            aria-labelledby="title-add-movie"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-add-movie">
+                  Adicionar filme
+                </h2>
+                <p class="modal-subtitle">
+                  O filme fica pendente até um administrador o aprovar.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="add-movie"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Dados do filme</p>
+              <div class="modal-columns">
+                <div class="upload-group">
+                  <label class="upload" for="movie-cover">
+                    <input
+                      class="sr-only"
+                      id="movie-cover"
+                      name="movie-cover"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Foto da capa</span>
+                    <span class="upload-hint">JPG/PNG · 2:3</span>
+                  </label>
+                  <label class="upload" for="movie-spine">
+                    <input
+                      class="sr-only"
+                      id="movie-spine"
+                      name="movie-spine"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Lombada</span>
+                    <span class="upload-hint">JPG · vertical</span>
+                  </label>
+                </div>
+                <div class="modal-fields">
+                  <div class="field">
+                    <label class="field-label" for="movie-title">Título</label>
+                    <input
+                      class="field-input"
+                      id="movie-title"
+                      name="movie-title"
+                      type="text"
+                      placeholder="Ex.: The NeverEnding Story"
+                      required
+                    />
+                  </div>
+                  <div class="modal-row-3">
+                    <div class="field">
+                      <label class="field-label" for="movie-year">Ano</label>
+                      <input
+                        class="field-input"
+                        id="movie-year"
+                        name="movie-year"
+                        type="number"
+                        placeholder="1984"
+                        min="1900"
+                        max="2026"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-duration"
+                        >Duração (min)</label
+                      >
+                      <input
+                        class="field-input"
+                        id="movie-duration"
+                        name="movie-duration"
+                        type="number"
+                        placeholder="102"
+                        min="1"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-price"
+                        >Preço por dia</label
+                      >
+                      <input
+                        class="field-input"
+                        id="movie-price"
+                        name="movie-price"
+                        type="number"
+                        placeholder="1,00 €"
+                        min="0"
+                        step="0.01"
+                      />
+                    </div>
+                  </div>
+                  <div class="modal-row">
+                    <div class="field">
+                      <label class="field-label" for="movie-genre"
+                        >Género</label
+                      >
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="movie-genre"
+                          name="movie-genre"
+                        >
+                          <option>Ação</option>
+                          <option>Aventura</option>
+                          <option>Comédia</option>
+                          <option>Drama</option>
+                          <option>Fantasia</option>
+                          <option>Ficção científica</option>
+                          <option>Infantil</option>
+                          <option>Musical</option>
+                          <option>Terror</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="movie-rating"
+                        >Classificação</label
+                      >
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="movie-rating"
+                          name="movie-rating"
+                        >
+                          <option>M/6</option>
+                          <option>M/12</option>
+                          <option>M/14</option>
+                          <option>M/16</option>
+                          <option>M/18</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-director"
+                      >Realização</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-director"
+                      name="movie-director"
+                      type="text"
+                      placeholder="Ex.: Wolfgang Petersen"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-cast"
+                      >Elenco principal (separado por vírgulas)</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-cast"
+                      name="movie-cast"
+                      type="text"
+                      placeholder="Ex.: Barret Oliver, Noah Hathaway"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-synopsis"
+                      >Sinopse</label
+                    >
+                    <textarea
+                      class="field-input"
+                      id="movie-synopsis"
+                      name="movie-synopsis"
+                      rows="3"
+                      placeholder="Uma frase ou duas sobre o filme."
+                    ></textarea>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="movie-copies"
+                      >Nº de cassetes a criar</label
+                    >
+                    <input
+                      class="field-input"
+                      id="movie-copies"
+                      name="movie-copies"
+                      type="number"
+                      placeholder="2"
+                      min="1"
+                      max="20"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="modal-actions">
+                <button class="button" type="submit">
+                  Enviar para aprovação
+                </button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="add-movie"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+          <!-- Pop-up (popover): opens without JavaScript. Fase 2: o envio é feito pela API -->
+          <div
+            class="modal-wide"
+            id="fix-request"
+            popover
+            role="dialog"
+            aria-labelledby="title-fix-request"
+          >
+            <div class="modal-header">
+              <div>
+                <h2 class="modal-title" id="title-fix-request">
+                  Corrigir pedido
+                </h2>
+                <p class="modal-subtitle">
+                  Rejeitado por Diogo Castanho: a capa está desfocada, envia
+                  outra imagem.
+                </p>
+              </div>
+              <button
+                class="modal-close"
+                type="button"
+                popovertarget="fix-request"
+                popovertargetaction="hide"
+              >
+                <span class="sr-only">Fechar</span
+                ><i class="icon-x" aria-hidden="true"></i>
+              </button>
+            </div>
+            <form class="form" action="#" onsubmit="return false;" method="post">
+              <p class="modal-section">Dados do filme</p>
+              <div class="modal-columns">
+                <div class="upload-group">
+                  <label class="upload" for="fix-cover">
+                    <input
+                      class="sr-only"
+                      id="fix-cover"
+                      name="fix-cover"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Foto da capa</span>
+                    <span class="upload-hint">JPG/PNG · 2:3</span>
+                  </label>
+                  <label class="upload" for="fix-spine">
+                    <input
+                      class="sr-only"
+                      id="fix-spine"
+                      name="fix-spine"
+                      type="file"
+                      accept="image/*"
+                    />
+                    <span class="upload-icon" aria-hidden="true">+</span>
+                    <span class="upload-title">Lombada</span>
+                    <span class="upload-hint">JPG · vertical</span>
+                  </label>
+                </div>
+                <div class="modal-fields">
+                  <div class="field">
+                    <label class="field-label" for="fix-title">Título</label>
+                    <input
+                      class="field-input"
+                      id="fix-title"
+                      name="fix-title"
+                      type="text"
+                      placeholder="Ex.: The NeverEnding Story"
+                      value="Willow"
+                      required
+                    />
+                  </div>
+                  <div class="modal-row-3">
+                    <div class="field">
+                      <label class="field-label" for="fix-year">Ano</label>
+                      <input
+                        class="field-input"
+                        id="fix-year"
+                        name="fix-year"
+                        type="number"
+                        placeholder="1984"
+                        min="1900"
+                        max="2026"
+                        value="1988"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="fix-duration"
+                        >Duração (min)</label
+                      >
+                      <input
+                        class="field-input"
+                        id="fix-duration"
+                        name="fix-duration"
+                        type="number"
+                        placeholder="102"
+                        min="1"
+                        value="126"
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="fix-price"
+                        >Preço por dia</label
+                      >
+                      <input
+                        class="field-input"
+                        id="fix-price"
+                        name="fix-price"
+                        type="number"
+                        placeholder="1,00 €"
+                        min="0"
+                        step="0.01"
+                        value="1.00"
+                      />
+                    </div>
+                  </div>
+                  <div class="modal-row">
+                    <div class="field">
+                      <label class="field-label" for="fix-genre">Género</label>
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="fix-genre"
+                          name="fix-genre"
+                        >
+                          <option>Aventura</option>
+                          <option>Ação</option>
+                          <option>Comédia</option>
+                          <option>Drama</option>
+                          <option>Fantasia</option>
+                          <option>Ficção científica</option>
+                          <option>Infantil</option>
+                          <option>Musical</option>
+                          <option>Terror</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                    <div class="field">
+                      <label class="field-label" for="fix-rating"
+                        >Classificação</label
+                      >
+                      <span class="select"
+                        ><select
+                          class="field-input"
+                          id="fix-rating"
+                          name="fix-rating"
+                        >
+                          <option>M/6</option>
+                          <option>M/12</option>
+                          <option>M/14</option>
+                          <option>M/16</option>
+                          <option>M/18</option></select
+                        ><i
+                          class="select-icon icon-chevron-down"
+                          aria-hidden="true"
+                        ></i
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="fix-director"
+                      >Realização</label
+                    >
+                    <input
+                      class="field-input"
+                      id="fix-director"
+                      name="fix-director"
+                      type="text"
+                      placeholder="Ex.: Wolfgang Petersen"
+                      value="Ron Howard"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="fix-cast"
+                      >Elenco principal (separado por vírgulas)</label
+                    >
+                    <input
+                      class="field-input"
+                      id="fix-cast"
+                      name="fix-cast"
+                      type="text"
+                      placeholder="Ex.: Barret Oliver, Noah Hathaway"
+                      value="Warwick Davis, Val Kilmer"
+                    />
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="fix-synopsis"
+                      >Sinopse</label
+                    >
+                    <textarea
+                      class="field-input"
+                      id="fix-synopsis"
+                      name="fix-synopsis"
+                      rows="3"
+                      placeholder="Uma frase ou duas sobre o filme."
+                    >
+Um agricultor tem de proteger uma bebé da rainha que a quer destruir.</textarea>
+                  </div>
+                  <div class="field">
+                    <label class="field-label" for="fix-copies"
+                      >Nº de cassetes a criar</label
+                    >
+                    <input
+                      class="field-input"
+                      id="fix-copies"
+                      name="fix-copies"
+                      type="number"
+                      placeholder="2"
+                      min="1"
+                      max="20"
+                      value="1"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="modal-actions">
+                <button class="button" type="submit">
+                  Reenviar para aprovação
+                </button>
+                <button
+                  class="button-white"
+                  type="button"
+                  popovertarget="fix-request"
+                  popovertargetaction="hide"
+                >
+                  Cancelar
+                </button>
+              </div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

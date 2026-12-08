@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devoluções · Back office — Woogie Boogie Video Club</title>
+    <meta
+      name="description"
+      content="Back office do Woogie Boogie Video Club: Devoluções."
+    />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/backoffice.css" />
+  </head>
+  <body class="backoffice">
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <div class="backoffice-layout">
+      <!-- Sidebar menu (desktop) -->
+      <aside class="sidebar" aria-label="Menu do back office">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <p class="sidebar-role">BACK OFFICE · EMPREGADO</p>
+        <nav aria-label="Secções do back office">
+          <ul class="sidebar-links">
+            <li><a class="sidebar-link" href="index.html">Balcão</a></li>
+            <li>
+              <a class="sidebar-link" href="pickups.html"
+                >Reservas do dia<span class="sidebar-count">6</span></a
+              >
+            </li>
+            <li>
+              <a class="sidebar-link" href="returns.html" aria-current="page"
+                >Devoluções<span class="sidebar-count">3</span></a
+              >
+            </li>
+            <li>
+              <a class="sidebar-link" href="requests.html"
+                >Os meus pedidos<span class="sidebar-count">1</span></a
+              >
+            </li>
+            <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-user">
+          <span class="avatar-large" aria-hidden="true">ID</span>
+          <p class="sidebar-user-name">
+            Inês Duarte<span>Empregada de balcão</span>
+          </p>
+        </div>
+        <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+      </aside>
+
+      <div class="backoffice-main">
+        <!-- Top bar (mobile) -->
+        <header class="mobile-bar">
+          <a
+            class="logo"
+            href="index.html"
+            aria-label="Woogie Boogie Video Club — página inicial"
+            ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+              class="logo-text"
+              ><span class="logo-name">Woogie Boogie</span
+              ><span class="logo-sub">VIDEO CLUB</span></span
+            ></a
+          >
+          <span class="avatar" aria-hidden="true">ID</span>
+          <details class="mobile-drawer">
+            <summary class="mobile-drawer-button">
+              <span class="sr-only">Abrir menu</span
+              ><i class="icon-menu" aria-hidden="true"></i>
+            </summary>
+            <nav
+              class="mobile-drawer-panel"
+              aria-label="Secções do back office (mobile)"
+            >
+              <p class="sidebar-role">BACK OFFICE · EMPREGADO</p>
+              <ul class="sidebar-links">
+                <li><a class="sidebar-link" href="index.html">Balcão</a></li>
+                <li>
+                  <a class="sidebar-link" href="pickups.html"
+                    >Reservas do dia<span class="sidebar-count">6</span></a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="sidebar-link"
+                    href="returns.html"
+                    aria-current="page"
+                    >Devoluções<span class="sidebar-count">3</span></a
+                  >
+                </li>
+                <li>
+                  <a class="sidebar-link" href="requests.html"
+                    >Os meus pedidos<span class="sidebar-count">1</span></a
+                  >
+                </li>
+                <li><a class="sidebar-link" href="tapes.html">Cassetes</a></li>
+              </ul>
+              <a class="sidebar-logout" href="../index.html">Terminar sessão</a>
+            </nav>
+          </details>
+        </header>
+
+        <header class="topbar">
+          <div>
+            <h1 class="topbar-title">Devoluções</h1>
+            <p class="topbar-subtitle">Recebe as cassetes e regista atrasos</p>
+          </div>
+          <form class="topbar-search" action="#" onsubmit="return false;" role="search">
+            <label class="sr-only" for="search">Pesquisar</label>
+            <input
+              class="field-input"
+              id="search"
+              type="search"
+              name="q"
+              placeholder="Pesquisar filme, sócio ou nº de reserva…"
+            />
+          </form>
+          <a class="topbar-bell" href="#">
+            <i class="icon-bell" aria-hidden="true"></i>
+            <span class="sr-only">Notificações:</span>
+            <span class="topbar-bell-count">3</span>
+          </a>
+        </header>
+
+        <main class="backoffice-content" id="content">
+          <form class="scanner" action="#" onsubmit="return false;" method="get">
+            <div class="field">
+              <label class="field-label" for="tape-code"
+                >Ler código de barras da cassete</label
+              >
+              <input
+                class="field-input"
+                id="tape-code"
+                name="code"
+                placeholder="WB-VHS-0003"
+              />
+            </div>
+          </form>
+          <div class="toolbar">
+            <ul class="chips" aria-label="Filtrar">
+              <li><a class="chip" href="#" aria-current="true">Hoje (9)</a></li>
+              <li><a class="chip" href="#">Em atraso (4)</a></li>
+              <li><a class="chip" href="#">Recebidas</a></li>
+            </ul>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">
+                Devoluções
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Sócio · Cassete</th>
+                  <th scope="col">Devolver até</th>
+                  <th scope="col">Atraso</th>
+                  <th scope="col">Multa</th>
+                  <th scope="col"><span class="sr-only">Ações</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Sócio · Cassete">
+                    Rita Alves · Blade Runner (WB-VHS-0003)
+                  </td>
+                  <td data-label="Devolver até">Sáb 17/10</td>
+                  <td data-label="Atraso">
+                    <span class="badge-rented">4 dias</span>
+                  </td>
+                  <td data-label="Multa">Multa 4,00 €</td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Receber
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Sócio · Cassete">
+                    João Pereira · Aliens (WB-VHS-0011)
+                  </td>
+                  <td data-label="Devolver até">Hoje</td>
+                  <td data-label="Atraso">
+                    <span class="badge-available">No prazo</span>
+                  </td>
+                  <td data-label="Multa">—</td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Receber
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td data-label="Sócio · Cassete">
+                    Ana Lopes · Gremlins (WB-VHS-0019)
+                  </td>
+                  <td data-label="Devolver até">Hoje</td>
+                  <td data-label="Atraso">
+                    <span class="badge-available">No prazo</span>
+                  </td>
+                  <td data-label="Multa">—</td>
+                  <td>
+                    <button class="button-table-red" type="button">
+                      Receber
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

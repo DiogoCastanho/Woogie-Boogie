@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagamento — Woogie Boogie Video Club</title>
+    <meta name="description" content="Escolhe como pagar a tua reserva." />
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="../../node_modules/lucide-static/font/lucide.css"
+    />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/pages/counter.css" />
+    <script src="../scripts/menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Saltar para o conteúdo</a>
+    <header class="nav">
+      <div class="nav-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Início</a></li>
+            <li><a class="nav-link" href="catalog.html">Catálogo</a></li>
+            <li><a class="nav-link" href="auction.html">Leilão</a></li>
+            <li><a class="nav-link" href="team.html">Equipa</a></li>
+          </ul>
+        </nav>
+        <!-- Account menu -->
+        <details class="account-menu">
+          <summary class="account-menu-button">
+            <span class="avatar" aria-hidden="true">AD</span>
+            <span class="account-menu-name"
+              >Afonso Diogo<span class="account-menu-number"
+                >Sócio nº 0042</span
+              ></span
+            >
+            <span class="sr-only">Abrir o menu da conta</span>
+          </summary>
+          <div class="account-menu-panel">
+            <p class="account-menu-email">afonso.diogo@email.pt</p>
+            <ul class="account-menu-list">
+              <li><a href="profile.html">O meu perfil</a></li>
+              <li><a href="bookings.html">As minhas reservas</a></li>
+              <li><a href="invoices.html">Faturas</a></li>
+              <li><a href="bids.html">Os meus lances</a></li>
+              <li><a href="account.html">Dados da conta</a></li>
+            </ul>
+            <a class="account-menu-logout" href="../index.html"
+              >Terminar sessão</a
+            >
+          </div>
+        </details>
+        <button
+          class="nav-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+        >
+          <span class="sr-only">Abrir menu</span
+          ><i class="icon-menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" aria-hidden="true">
+      <div class="menu-mobile-top">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Woogie Boogie Video Club — página inicial"
+          ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+            class="logo-text"
+            ><span class="logo-name">Woogie Boogie</span
+            ><span class="logo-sub">VIDEO CLUB</span></span
+          ></a
+        >
+        <button class="menu-mobile-close" type="button">
+          <span class="sr-only">Fechar menu</span
+          ><i class="icon-x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Menu mobile">
+        <ul class="menu-mobile-links">
+          <li>
+            <a href="index.html">Início<span>01</span></a>
+          </li>
+          <li>
+            <a href="catalog.html">Catálogo<span>02</span></a>
+          </li>
+          <li>
+            <a href="auction.html">Leilão<span>03</span></a>
+          </li>
+          <li>
+            <a href="profile.html">Cartão de sócio<span>04</span></a>
+          </li>
+          <li>
+            <a href="team.html">Equipa<span>05</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="menu-mobile-footer">
+        <a class="button-wide" href="profile.html"
+          >O meu perfil (Afonso · 0042)</a
+        >
+        <p class="menu-mobile-note">
+          Novidades todas as sextas · Devolve até às 20h
+        </p>
+      </div>
+    </div>
+
+    <main id="content">
+      <header class="page-header">
+        <nav class="breadcrumbs" aria-label="Estás aqui">
+          <ol>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="counter.html">Balcão</a></li>
+            <li aria-current="page">Pagamento</li>
+          </ol>
+        </nav>
+        <div class="page-header-title">
+          <h1 class="title-h1">Pagamento</h1>
+          <p class="marker">quase a rebobinar!</p>
+        </div>
+      </header>
+
+      <div class="counter-page">
+        <ol class="steps" aria-label="Passos da reserva">
+          <li class="step-done"><span>✓</span>Balcão</li>
+          <li aria-current="step"><span>2</span>Pagamento</li>
+          <li><span>3</span>Confirmação</li>
+        </ol>
+        <form class="counter-grid" action="#" onsubmit="return false;" method="get">
+          <div class="payment-steps">
+            <fieldset class="card">
+              <legend class="card-title">1 · Como queres pagar?</legend>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input type="radio" name="method" value="card" checked />
+                  <span class="payment-option-text"
+                    >Cartão<span
+                      >Visa ou Mastercard, processado pela Stripe</span
+                    ></span
+                  >
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="method" value="mbway" />
+                  <span class="payment-option-text"
+                    >MB WAY<span>Pedido de pagamento no telemóvel</span></span
+                  >
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="method" value="counter" />
+                  <span class="payment-option-text"
+                    >Pagar ao balcão<span
+                      >Dinheiro ou cartão quando levantares</span
+                    ></span
+                  >
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="card">
+              <legend class="card-title">2 · Dados do cartão</legend>
+              <div class="field">
+                <label class="field-label" for="card-name"
+                  >Nome no cartão</label
+                >
+                <input
+                  class="field-input"
+                  id="card-name"
+                  name="card-name"
+                  value="Afonso Diogo"
+                  autocomplete="cc-name"
+                />
+              </div>
+              <div class="field">
+                <label class="field-label" for="card-number"
+                  >Número do cartão</label
+                >
+                <input
+                  class="field-input"
+                  id="card-number"
+                  name="card-number"
+                  inputmode="numeric"
+                  placeholder="1234 1234 1234 1234"
+                  autocomplete="cc-number"
+                />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="card-expiry">Validade</label>
+                  <input
+                    class="field-input"
+                    id="card-expiry"
+                    name="card-expiry"
+                    placeholder="MM / AA"
+                    autocomplete="cc-exp"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="card-cvc">CVC</label>
+                  <input
+                    class="field-input"
+                    id="card-cvc"
+                    name="card-cvc"
+                    inputmode="numeric"
+                    placeholder="123"
+                    autocomplete="cc-csc"
+                  />
+                </div>
+              </div>
+              <p class="small-note">
+                Pagamento seguro pela Stripe — os dados do cartão nunca passam
+                pelos nossos servidores.
+              </p>
+            </fieldset>
+
+            <fieldset class="card">
+              <legend class="card-title">3 · Fatura</legend>
+              <label class="checkbox"
+                ><input type="checkbox" name="invoice-nif" checked /><i
+                  class="checkbox-icon icon-check"
+                  aria-hidden="true"
+                ></i
+                >Quero fatura com NIF</label
+              >
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label" for="billing-name"
+                    >Nome na fatura</label
+                  >
+                  <input
+                    class="field-input"
+                    id="billing-name"
+                    name="billing-name"
+                    value="Afonso Diogo"
+                  />
+                </div>
+                <div class="field">
+                  <label class="field-label" for="nif">NIF</label>
+                  <input
+                    class="field-input"
+                    id="nif"
+                    name="nif"
+                    inputmode="numeric"
+                    pattern="[0-9]{9}"
+                    placeholder="123 456 789"
+                  />
+                </div>
+              </div>
+              <p class="small-note">
+                Sem NIF, a fatura sai como consumidor final. Enviamos o PDF para
+                afonso.diogo@email.pt.
+              </p>
+            </fieldset>
+          </div>
+
+          <aside class="card" aria-labelledby="title-booking">
+            <h2 class="card-title" id="title-booking">A tua reserva</h2>
+            <dl class="data-list">
+              <div>
+                <dt>Blade Runner · 3 dias</dt>
+                <dd>3,00 €</dd>
+              </div>
+              <div>
+                <dt>Ghostbusters · 5 dias</dt>
+                <dd>5,00 €</dd>
+              </div>
+              <div>
+                <dt>Levantamento</dt>
+                <dd>Sex 16/10 · até 20h</dd>
+              </div>
+              <div>
+                <dt>Subtotal (sem IVA)</dt>
+                <dd>6,50 €</dd>
+              </div>
+              <div>
+                <dt>IVA (23%)</dt>
+                <dd>1,50 €</dd>
+              </div>
+            </dl>
+            <p class="total-line">Total <strong>8,00 €</strong></p>
+            <button class="button-wide" type="button">Pagar 8,00 €</button>
+            <a class="back-link" href="counter.html">← Voltar ao balcão</a>
+          </aside>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a
+              class="logo"
+              href="index.html"
+              aria-label="Woogie Boogie Video Club — página inicial"
+              ><img class="logo-icon" src="../images/tape.svg" alt="" /><span
+                class="logo-text"
+                ><span class="logo-name">Woogie Boogie</span
+                ><span class="logo-sub">VIDEO CLUB</span></span
+              ></a
+            >
+          </div>
+          <div>
+            <h2 class="footer-title">LOJA</h2>
+            <ul class="footer-list">
+              <li><a href="catalog.html">Catálogo</a></li>
+              <li><a href="auction.html">Leilão</a></li>
+              <li><a href="profile.html">Cartão de sócio</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">INFORMAÇÃO</h2>
+            <ul class="footer-list">
+              <li><a href="team.html">Equipa</a></li>
+              <li><a href="team.html#contact">Contactos</a></li>
+              <li><a href="team.html#rules">Regras de aluguer</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">HORÁRIO</h2>
+            <ul class="footer-list">
+              <li>Seg a sáb: 10h – 22h</li>
+              <li>Dom: 14h – 20h</li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-copyright">© 2026 Woogie Boogie Video Club</p>
+      </div>
+    </footer>
+  </body>
+</html>

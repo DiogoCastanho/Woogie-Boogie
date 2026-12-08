@@ -128,7 +128,7 @@
           <span class="vhs-cover-top" aria-hidden="true"
             ><span>WOOGIE BOOGIE VIDEO CLUB</span><span>VHS</span></span
           ><span class="vhs-cover-poster-night"
-            ><span class="badge-reserved">Reservada</span
+            ><span class="badge-available">Disponível</span
             ><span class="vhs-cover-poster-title-archivo" aria-hidden="true"
               >Blade Runner</span
             ></span
@@ -141,7 +141,7 @@
         <div class="movie-detail-info">
           <h1 class="title-h1" id="title-movie">Blade Runner</h1>
           <ul class="chips" role="list">
-            <li><span class="badge-reserved">Reservada</span></li>
+            <li><span class="badge-available">Disponível</span></li>
             <li><span class="chip-mono">Ficção científica</span></li>
             <li><span class="chip-mono">M/16</span></li>
             <li><span class="chip-mono">1982</span></li>
@@ -149,18 +149,15 @@
           </ul>
           <h2 class="eyebrow">Sinopse</h2>
           <p class="lead-text">
-            Los Angeles, 2019. Numa cidade afogada em chuva e néon, Rick Deckard
-            — antigo caçador de replicantes — é obrigado a voltar ao ativo para
-            encontrar quatro androides em fuga. Quanto mais se aproxima deles,
-            mais difícil se torna perceber onde acaba a máquina e começa o
-            humano.
+            Em 2019, numa Los Angeles chuvosa e sobrepovoada, um antigo caçador
+            de andróides é chamado de volta ao serviço para eliminar um grupo de
+            replicantes fugitivos.
           </p>
           <h2 class="eyebrow">Elenco principal</h2>
           <ul class="chips" role="list">
             <li><span class="chip">Harrison Ford</span></li>
             <li><span class="chip">Rutger Hauer</span></li>
             <li><span class="chip">Sean Young</span></li>
-            <li><span class="chip">Edward James Olmos</span></li>
           </ul>
           <p><strong>Realização:</strong> Ridley Scott</p>
         </div>
@@ -178,48 +175,57 @@
             <li class="mini-tape-taken"></li>
             <li class="mini-tape-taken"></li>
           </ul>
-          <dl class="data-list">
-            <div>
-              <dt>Aluguer</dt>
-              <dd>3 dias</dd>
-            </div>
-            <div>
-              <dt>Preço</dt>
-              <dd>2,50 €</dd>
-            </div>
-            <div>
-              <dt>Devolução</dt>
-              <dd>até 14/10, 20h</dd>
-            </div>
-          </dl>
-          <form class="form" action="counter.html" method="get">
+          <form class="form" action="login.html" method="get">
+            <dl class="data-list">
+              <div>
+                <dt>Preço por dia</dt>
+                <dd>1,00 €</dd>
+              </div>
+            </dl>
             <div class="field">
-              <label class="field-label" for="member-number">Nº de sócio</label>
+              <label class="field-label" for="rental-days"
+                >Quantos dias queres?</label
+              >
               <input
-                class="field-input"
-                id="member-number"
-                name="member"
-                inputmode="numeric"
-                pattern="[0-9]{4}"
-                maxlength="4"
-                placeholder="Ex.: 0042"
+                class="days-input"
+                id="rental-days"
+                name="days"
+                type="number"
+                min="1"
+                max="7"
+                value="3"
                 required
               />
+              <p class="field-hint">mín. 1 · máx. 7</p>
             </div>
-            <button class="button-wide" type="submit">Alugar cassete</button>
+            <dl class="data-list">
+              <div>
+                <dt>Levantamento</dt>
+                <dd>Sexta, 16/10 · até 20h</dd>
+              </div>
+              <div>
+                <dt>Devolução</dt>
+                <dd>Segunda, 19/10 · até 20h</dd>
+              </div>
+            </dl>
+            <p class="total-line">Total <strong>3,00 €</strong></p>
+            <p class="small-note">
+              3 dias × 1,00 € · pagas online ou ao balcão
+            </p>
+            <!-- Phase 2: total and return date are recalculated with JavaScript -->
+            <button class="button-wide" type="submit">
+              Adicionar ao balcão
+            </button>
             <button
               class="button-mustard-wide"
               type="submit"
-              formaction="counter.html"
+              formaction="login.html"
             >
-              Reservar para sexta
+              Alugar já
             </button>
           </form>
-          <p class="muted-text">
-            Ainda não és sócio?
-            <a class="link" href="request-card.html"
-              >Pede o cartão em 1 minuto.</a
-            >
+          <p class="small-note">
+            Para alugar tens de iniciar sessão com o teu número de sócio.
           </p>
         </aside>
       </article>
@@ -338,6 +344,7 @@
             <ul class="footer-list">
               <li><a href="catalog.html">Catálogo</a></li>
               <li><a href="auction.html">Leilão</a></li>
+              <li><a href="request-card.html">Cartão de sócio</a></li>
             </ul>
           </div>
           <div>
@@ -345,7 +352,7 @@
             <ul class="footer-list">
               <li><a href="team.html">Equipa</a></li>
               <li><a href="team.html#contact">Contactos</a></li>
-              <li><a href="member-card.html#rules">Regras de aluguer</a></li>
+              <li><a href="team.html#rules">Regras de aluguer</a></li>
             </ul>
           </div>
           <div>

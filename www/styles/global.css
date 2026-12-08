@@ -1,15 +1,5 @@
-/* ==========================================================================
-   Woogie Boogie Video Club — global.css
-   Everything shared by more than one page, in the order it appears on a
-   page: foundations → header → content → footer → responsive.
-   Each element uses a single class that holds all of its styles
-   (e.g. .button-mustard = a full button in mustard).
-   What is unique to a single page lives in pages/<page>.css.
-   ========================================================================== */
+/* Global styles */
 
-/* ==========================================================================
-   1. Tokens
-   ========================================================================== */
 :root {
   --color-paper: #f4ead5;
   --color-paper-dark: #e7d8b8;
@@ -36,9 +26,7 @@
   --nav-height: 82px;
 }
 
-/* ==========================================================================
-   2. Reset
-   ========================================================================== */
+/* ========== Reset ========== */
 * {
   box-sizing: border-box;
 }
@@ -106,9 +94,7 @@ ul[role="list"] {
   padding: 0;
 }
 
-/* ==========================================================================
-   3. Accessibility
-   ========================================================================== */
+/* ========== Accessibility ========== */
 :focus-visible {
   outline: 3px solid var(--color-teal);
   outline-offset: 3px;
@@ -143,9 +129,7 @@ ul[role="list"] {
   top: 16px;
 }
 
-/* ==========================================================================
-   4. Typography
-   ========================================================================== */
+/* ========== Typography ========== */
 .title-h1 {
   font-family: var(--font-display);
   font-weight: 400;
@@ -219,9 +203,7 @@ ul[role="list"] {
   font-size: 14px;
 }
 
-/* ==========================================================================
-   5. Layout
-   ========================================================================== */
+/* ========== Layout ========== */
 .container {
   width: 100%;
   max-width: calc(var(--max-width) + 2 * var(--gutter));
@@ -245,9 +227,7 @@ ul[role="list"] {
   padding-block: 0 72px;
 }
 
-/* ==========================================================================
-   6. Header
-   ========================================================================== */
+/* ========== Header ========== */
 /* ---------- Logo ---------- */
 .logo {
   display: inline-flex;
@@ -264,6 +244,7 @@ ul[role="list"] {
 }
 
 .logo-name {
+  white-space: nowrap;
   font-family: var(--font-display);
   font-size: 22px;
   letter-spacing: -0.22px;
@@ -300,7 +281,6 @@ ul[role="list"] {
   text-transform: uppercase;
 }
 
-/* Tape drawing used by the logo and the member card */
 .logo-icon {
   width: 70px;
   height: 38px;
@@ -364,6 +344,7 @@ ul[role="list"] {
 }
 
 .nav-menu-button {
+  flex: 0 0 auto;
   display: none;
   width: 44px;
   height: 44px;
@@ -381,7 +362,7 @@ ul[role="list"] {
   line-height: 1;
 }
 
-/* ---------- Mobile menu (side panel) ---------- */
+/* ---------- Mobile menu ---------- */
 .menu-mobile {
   position: fixed;
   inset: 0;
@@ -467,9 +448,7 @@ ul[role="list"] {
   color: var(--color-mustard);
 }
 
-/* ==========================================================================
-   7. Page structure
-   ========================================================================== */
+/* ========== Page structure ========== */
 /* ---------- Page header ---------- */
 .page-header {
   width: 100%;
@@ -556,9 +535,7 @@ ul[role="list"] {
   margin-bottom: 28px;
 }
 
-/* ==========================================================================
-   8. Actions
-   ========================================================================== */
+/* ========== Actions ========== */
 /* ---------- Buttons ---------- */
 .button {
   display: inline-flex;
@@ -754,6 +731,38 @@ ul[role="list"] {
   width: 100%;
 }
 
+.button-small:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-small:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-small {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
 /* ---------- Button group ---------- */
 .button-group-center {
   display: flex;
@@ -770,10 +779,8 @@ ul[role="list"] {
   font-size: 14px;
 }
 
-/* ==========================================================================
-   9. Labels
-   ========================================================================== */
-/* ---------- Badges (stickers) ---------- */
+/* ========== Labels ========== */
+/* ---------- Badges ---------- */
 .badge {
   display: inline-flex;
   align-items: center;
@@ -883,14 +890,8 @@ ul[role="list"] {
   background: var(--color-mustard);
 }
 
-.chip-active {
-  background: var(--color-mustard);
-}
-
-/* ==========================================================================
-   10. Containers
-   ========================================================================== */
-/* ---------- Shelf: band with a blue plank underneath ---------- */
+/* ========== Containers ========== */
+/* ---------- Shelf ---------- */
 .shelf {
   position: relative;
   background: var(--color-paper-dark);
@@ -907,13 +908,13 @@ ul[role="list"] {
   background: var(--color-night);
 }
 
-/* ---------- Slider: scrolling row of items (used on mobile) ---------- */
+/* ---------- Slider ---------- */
 .cover-row > * {
   flex: 0 0 auto;
   scroll-snap-align: start;
 }
 
-/* ---------- Cover row: row of VHS covers on a shelf ---------- */
+/* ---------- Cover row ---------- */
 .cover-row {
   display: flex;
   gap: 20px;
@@ -926,9 +927,7 @@ ul[role="list"] {
   justify-content: space-between;
 }
 
-/* ==========================================================================
-   11. Store items
-   ========================================================================== */
+/* ========== Store items ========== */
 /* ---------- VHS cover ---------- */
 .vhs-cover {
   display: flex;
@@ -1238,15 +1237,15 @@ a.vhs-cover:hover {
   height: 3px;
 }
 
-.member-card-stripes span:nth-child(1) {
+.stripe-red {
   background: var(--color-red);
 }
 
-.member-card-stripes span:nth-child(2) {
+.stripe-mustard {
   background: var(--color-mustard);
 }
 
-.member-card-stripes span:nth-child(3) {
+.stripe-teal {
   background: var(--color-teal);
 }
 
@@ -1310,7 +1309,7 @@ a.vhs-cover:hover {
   font-size: 12px;
 }
 
-/* ---------- Barcode (member card and booking receipt) ---------- */
+/* ---------- Barcode ---------- */
 .barcode {
   width: 120px;
   height: 30px;
@@ -1334,10 +1333,8 @@ a.vhs-cover:hover {
   );
 }
 
-/* ==========================================================================
-   12. Lists
-   ========================================================================== */
-/* ---------- Data list (label / value pairs) ---------- */
+/* ========== Lists ========== */
+/* ---------- Data list ---------- */
 .data-list {
   display: grid;
   gap: 10px;
@@ -1355,7 +1352,7 @@ a.vhs-cover:hover {
   text-align: right;
 }
 
-/* ---------- Square list (bullets with coloured squares) ---------- */
+/* ---------- Square list ---------- */
 .square-red {
   flex: 0 0 16px;
   width: 16px;
@@ -1400,9 +1397,7 @@ a.vhs-cover:hover {
   color: var(--color-ink);
 }
 
-/* ==========================================================================
-   13. Forms
-   ========================================================================== */
+/* ========== Forms ========== */
 .form {
   display: grid;
   gap: 18px;
@@ -1435,7 +1430,7 @@ a.vhs-cover:hover {
   color: #6e6879;
 }
 
-/* ---------- Select (with Lucide chevron-down icon) ---------- */
+/* ---------- Select ---------- */
 select.field-input {
   appearance: none;
   padding-right: 40px;
@@ -1456,7 +1451,7 @@ select.field-input {
   pointer-events: none;
 }
 
-/* ---------- Checkbox (with Lucide check icon) ---------- */
+/* ---------- Checkbox ---------- */
 .checkbox {
   position: relative;
   display: inline-flex;
@@ -1496,7 +1491,7 @@ select.field-input {
   visibility: visible;
 }
 
-/* ---------- Auth layout (Log in / Request card / Reset password) ---------- */
+/* ---------- Auth layout ---------- */
 .auth {
   width: 100%;
   max-width: calc(var(--max-width) + 2 * var(--gutter));
@@ -1537,9 +1532,7 @@ select.field-input {
   justify-self: end;
 }
 
-/* ==========================================================================
-   14. Footer
-   ========================================================================== */
+/* ========== Footer ========== */
 .footer {
   background: var(--color-night);
   color: var(--color-paper);
@@ -1583,9 +1576,470 @@ select.field-input {
   font-size: 12px;
 }
 
-/* ==========================================================================
-   15. Responsive (widest breakpoint first)
-   ========================================================================== */
+/* ========== Member area and back office ========== */
+/* ---------- More buttons ---------- */
+.button-teal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-teal);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button-white:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--color-ink);
+}
+
+.button-white:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--color-ink);
+}
+
+.button-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border: var(--stroke);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.button-table {
+  display: inline-block;
+  padding: 6px 12px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button-table-red {
+  display: inline-block;
+  padding: 6px 12px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-red);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button-table-teal {
+  display: inline-block;
+  padding: 6px 12px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  background: var(--color-teal);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.badge-night {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-s);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  background: var(--color-night);
+  color: var(--color-white);
+  white-space: nowrap;
+}
+
+/* ---------- Avatar ---------- */
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border: var(--stroke-thin);
+  border-radius: 50%;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+
+.avatar-large {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  border: var(--stroke);
+  border-radius: 50%;
+  background: var(--color-mustard);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 22px;
+}
+
+/* ---------- Account menu ---------- */
+.account-menu {
+  position: relative;
+}
+
+.account-menu-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.account-menu-name {
+  display: grid;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.account-menu-number {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  color: var(--color-mustard);
+}
+
+.account-menu-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 12px);
+  width: 280px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  background: var(--color-white);
+  color: var(--color-ink);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+}
+
+.account-menu-email {
+  margin: 0;
+  font-size: 14px;
+  color: #6e6879;
+}
+
+.account-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.account-menu-list a {
+  display: block;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-paper-dark);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.account-menu-list a:hover {
+  color: var(--color-red);
+}
+
+.account-menu-logout {
+  color: var(--color-red);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ---------- Steps ---------- */
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.steps span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: var(--stroke-thin);
+  border-radius: 50%;
+  background: var(--color-white);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.steps li[aria-current="step"] span {
+  background: var(--color-mustard);
+}
+
+.steps .step-done span {
+  background: var(--color-teal);
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.card-title {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1.82px;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+
+/* ---------- Total line ---------- */
+.total-line {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 14px;
+  border-top: var(--stroke-thin);
+  font-weight: 700;
+}
+
+.total-line strong {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 30px;
+}
+
+.small-note {
+  margin: 0;
+  font-size: 13px;
+  color: #6e6879;
+}
+
+/* ---------- Number of days ---------- */
+.days-input {
+  width: 120px;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: var(--stroke-thin);
+  border-radius: var(--radius-m);
+  background: var(--color-white);
+  font-weight: 700;
+  text-align: center;
+}
+
+.field-hint {
+  margin: 0;
+  font-size: 13px;
+  color: #6e6879;
+}
+
+/* ---------- Statistic cards ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 0;
+}
+
+.stat-white {
+  padding: 18px 20px;
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  background: var(--color-white);
+}
+
+.stat-mustard {
+  padding: 18px 20px;
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  background: var(--color-mustard);
+}
+
+.stat-teal {
+  padding: 18px 20px;
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  background: var(--color-teal);
+}
+
+.stat-pink {
+  padding: 18px 20px;
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  background: var(--color-pink);
+}
+
+.stat-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.32px;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  margin: 6px 0 2px;
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.stat-note {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* ---------- Toolbar ---------- */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.toolbar .chips {
+  margin: 0;
+}
+
+/* ---------- Panel ---------- */
+.panel {
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+
+.panel-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* ---------- Table ---------- */
+.table-wrap {
+  overflow-x: auto;
+  background: var(--color-white);
+  border: var(--stroke);
+  border-radius: var(--radius-l);
+  box-shadow: var(--shadow);
+}
+
+.panel .table-wrap {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  padding: 12px 16px;
+  background: var(--color-paper-dark);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 14px 16px;
+  border-top: 1px solid var(--color-paper-dark);
+  vertical-align: middle;
+}
+
+.table td:first-child {
+  font-weight: 700;
+}
+
+/* ========== Responsive ========== */
 @media (max-width: 1024px) {
   .nav-links {
     gap: 2px;
@@ -1713,19 +2167,55 @@ select.field-input {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    scroll-behavior: auto !important;
+@media (max-width: 860px) {
+  .account-menu-name {
+    display: none;
   }
 
-  *::before {
-    transition: none !important;
-    scroll-behavior: auto !important;
+  .account-menu-panel {
+    right: -52px;
   }
 
-  *::after {
-    transition: none !important;
-    scroll-behavior: auto !important;
+  .panel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tr {
+    display: grid;
+    gap: 6px;
+    padding: 14px 16px;
+    border-top: 1px solid var(--color-paper-dark);
+  }
+
+  .table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0;
+    border: 0;
+    text-align: right;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 1.1px;
+    text-align: left;
+    text-transform: uppercase;
   }
 }
